@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DocuMind — AI / Обработка на документи | Devixa</title>
+<meta name="description" content="AI работен поток, който чете входящите фактури, извлича данните и ги подава за проверка — човек одобрява, системата въвежда.">
+<meta name="theme-color" content="#07080d">
+<link rel="alternate" hreflang="bg" href="../projects/documind.html">
+<link rel="alternate" hreflang="en" href="../en/projects/documind.html">
+<link rel="alternate" hreflang="de" href="../de/projects/documind.html">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="is-project" data-accent="#a06bff" data-accent2="#ff5fa8">
+<a class="skip" href="#main">Към съдържанието</a>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__mark">devixa<i>.</i></div>
+  <div class="preloader__row"><span>Зареждане на системата</span><span id="preCount">000</span></div>
+  <div class="preloader__bar"><i id="preBar"></i></div>
+</div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <a class="logo" href="../" aria-label="Devixa — начало">devixa<i>.</i></a>
+  <nav class="nav">
+    <a href="../#journey">Път на растеж</a>
+    <a href="../#services">Услуги</a>
+    <a href="../#work">Проекти</a>
+    <a href="../#estimate">Калкулатор</a>
+    <a href="../#insights">Статии</a>
+    <a href="../#contact">Контакт</a>
+  </nav>
+  <div class="header__right">
+    <div class="lang"><a href="../de/projects/documind.html" hreflang="de" lang="de">DE</a><a href="../en/projects/documind.html" hreflang="en" lang="en">EN</a><a class="is-on" aria-current="true" href="../projects/documind.html" hreflang="bg" lang="bg">BG</a></div>
+    <a class="btn btn--sm" href="../#contact" data-magnet><span>Стартирай проект</span></a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav>
+    <a href="../#journey"><small>01</small>Път на растеж</a>
+    <a href="../#services"><small>02</small>Услуги</a>
+    <a href="../#work"><small>03</small>Проекти</a>
+    <a href="../#estimate"><small>04</small>Калкулатор</a>
+    <a href="../#insights"><small>05</small>Статии</a>
+    <a href="../#contact"><small>06</small>Контакт</a>
+  </nav>
+  <div class="menu__foot"><a href="mailto:office@devixa.de">office@devixa.de</a><div class="lang"><a href="../de/projects/documind.html" hreflang="de" lang="de">DE</a><a href="../en/projects/documind.html" hreflang="en" lang="en">EN</a><a class="is-on" aria-current="true" href="../projects/documind.html" hreflang="bg" lang="bg">BG</a></div></div>
+</div>
+
+
+<main id="main">
+
+<section class="sec phero" id="hero" data-sec="hero">
+  <div class="sec-inner">
+    <a class="back mono" href="../#work" data-in>← Всички проекти</a>
+    <p class="proj__top mono" data-in><span>Проект 07 / 08</span><span class="badge">Концепт</span><span>AI / Обработка на документи</span></p>
+    <h1 class="hero__title phero__title"><span class="ln"><span>DocuMind</span></span></h1>
+    <p class="phero__lead" data-in>AI работен поток, който чете входящите фактури, извлича данните и ги подава за проверка — човек одобрява, системата въвежда.</p>
+    <dl class="phero__facts" data-in>
+      <div><dt class="mono">Сектор</dt><dd>AI / Обработка на документи</dd></div>
+      <div><dt class="mono">Статус</dt><dd>Концепт</dd></div>
+      <div><dt class="mono">Технологии</dt><dd>Node.js · OpenAI API · Webhooks</dd></div>
+      
+    </dl>
+    <figure class="phero__img" id="projFigure"><img src="../assets/img/project-documind.svg" alt="DocuMind — AI работен поток: извличане на данни, проверка от човек и експорт към счетоводния софтуер." width="1200" height="800"></figure>
+  </div>
+</section>
+
+<section class="sec pbody" data-sec="insights">
+  <div class="sec-inner">
+    <div class="pcols">
+      <div class="pcol rv"><p class="eyebrow mono"><b>01</b> Клиент</p><p>Счетоводна кантора с голям обем входящи фактури.</p></div>
+      <div class="pcol rv"><p class="eyebrow mono"><b>02</b> Задача</p><p>Край на ръчното въвеждане на данни от фактури и имейли.</p></div>
+      <div class="pcol rv"><p class="eyebrow mono"><b>03</b> Решение</p><p>AI работен поток: извличане на данни, проверка от човек и експорт към счетоводния софтуер.</p></div>
+    </div>
+    <div class="pfeat">
+      <header><p class="eyebrow mono rv"><b>04</b> Какво включва</p><p class="pnote rv">Концептуален проект — показва подхода ни към такъв тип задача, не е клиентска разработка.</p></header>
+      <ol><li class="rv"><span class="mono">01</span><p>Приемане на фактури от имейл и качени файлове</p></li><li class="rv"><span class="mono">02</span><p>Извличане на доставчик, суми, дати и ДДС</p></li><li class="rv"><span class="mono">03</span><p>Проверка и одобрение от човек преди запис</p></li><li class="rv"><span class="mono">04</span><p>Експорт към счетоводния софтуер</p></li></ol>
+    </div>
+    <div class="ptech rv"><p class="eyebrow mono"><b>05</b> Технологии</p><ul class="chips mono"><li>Node.js</li><li>OpenAI API</li><li>Webhooks</li></ul></div>
+  </div>
+</section>
+
+<section class="sec pmore" data-sec="work">
+  <div class="sec-inner">
+    <header class="sec-head sec-head--row"><h2 class="h2 rv">Още проекти</h2><a class="more rv" href="../#work">Всички проекти <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></header>
+    <div class="minis">
+      <a class="mini rv" href="baltica-stay.html">
+        <span class="mini__img"><img src="../assets/img/project-baltica-stay.svg" alt="" width="1200" height="800" loading="lazy"></span>
+        <span class="proj__top mono"><span class="badge">Концепт</span><span>Хотелиерство / Директни резервации</span></span>
+        <strong>Baltica Stay</strong>
+        <span class="more">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="mini rv" href="snow-school.html">
+        <span class="mini__img"><img src="../assets/img/project-snow-school.svg" alt="" width="1200" height="800" loading="lazy"></span>
+        <span class="proj__top mono"><span class="badge badge--live">Live</span><span>Туризъм / Планински резервации</span></span>
+        <strong>Snow-School.bg</strong>
+        <span class="more">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="mini rv" href="modelo-mes.html">
+        <span class="mini__img"><img src="../assets/img/project-modelo-mes.svg" alt="" width="1200" height="800" loading="lazy"></span>
+        <span class="proj__top mono"><span class="badge badge--live">Live</span><span>Индустриално производство</span></span>
+        <strong>Modelo MES</strong>
+        <span class="more">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec pcta" data-sec="contact">
+  <div class="sec-inner">
+    <p class="eyebrow mono rv"><b>→</b> Контакт</p>
+    <h2 class="h2 h2--xl rv">Кажете ни какво трябва да работи.</h2>
+    <p class="sec-lead rv">Опишете процеса или проекта си. Отговаряме в рамките на един работен ден.</p>
+    <div class="hero__cta rv">
+      <a class="btn" href="../#contact" data-magnet><span>Стартирай проект</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <a class="btn btn--ghost" href="../#estimate" data-magnet><span>Изчисли цена</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="footer__big" aria-hidden="true">devixa<i>.</i></p>
+  <p class="footer__tag">Системи, разработени в ЕС. Поддържани с години.</p>
+  <div class="footer__cols">
+    <div><h4 class="mono">Контакт</h4><a href="mailto:office@devixa.de">office@devixa.de</a><a href="mailto:support@devixa.de">support@devixa.de</a><a href="tel:+4915511419165">+49 155 11419165</a><a href="tel:+359895780379">+359 895 780 379</a></div>
+    <div><h4 class="mono">Пазари</h4><span>Deutschland — DE</span><span>България — BG</span><span>Polska — PL</span><span>International</span></div>
+    <div><h4 class="mono">Правна информация</h4><a href="https://devixa.de/bg/imprint">Импресум</a><a href="https://devixa.de/bg/privacy">Поверителност</a></div>
+    <div><h4 class="mono">Език</h4><a href="../de/projects/documind.html" hreflang="de" lang="de">Deutsch</a><a href="../en/projects/documind.html" hreflang="en" lang="en">English</a><a href="../projects/documind.html" hreflang="bg" lang="bg">Български</a></div>
+  </div>
+  <div class="footer__base mono"><span>© 2026 Creative Solutions 88 EOOD · Bulgaria (EU)</span><span>Всички права запазени.</span><a href="#main">Нагоре ↑</a></div>
+</footer>
+
+<script>window.I18N={"type":"Тип система","comps":"Компоненти","time":"Срок","range":"Ориентировъчен диапазон","vat":"без ДДС","hello":"Здравейте,\nбих искал(а) фиксирана оферта за следната конфигурация:","required":"Моля, попълнете задължителните полета.","sending":"Отваряме имейл клиента ви с готовото запитване. Отговаряме в рамките на един работен ден.","subject":"Запитване от","name":"Име","email":"Имейл","company":"Фирма","ptype":"Тип проект","budget":"Бюджет","about":"Запитване относно проект"}</script>
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script type="module" src="../js/main.js"></script>
+</body>
+</html>

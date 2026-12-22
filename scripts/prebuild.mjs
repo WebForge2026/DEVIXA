@@ -17,6 +17,7 @@ const routes = [
   ...articleSlugs.map((slug) => ({ path: `/insights/${slug}`, priority: '0.7', changeFrequency: 'monthly' })),
   { path: '/imprint', priority: '0.2', changeFrequency: 'yearly' },
   { path: '/privacy', priority: '0.2', changeFrequency: 'yearly' },
+  ...['snow-school', 'modelo-mes', 'manwalt', 'vinaro', 'klinikplan', 'frachtpilot', 'documind', 'baltica-stay'].map((slug) => ({ path: `/projects/${slug}.html`, priority: '0.7', changeFrequency: 'monthly' })),
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

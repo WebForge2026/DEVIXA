@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devixa — Websites, Webshops &amp; Business Systems at a Fixed Price</title>
+<meta name="description" content="Digital solutions for ambitious businesses: websites, webshops, and business systems — built for your operations. Written fixed-price quote before project start.">
+<meta name="theme-color" content="#07080d">
+<link rel="alternate" hreflang="bg" href="../">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__mark">devixa<i>.</i></div>
+  <div class="preloader__row"><span>Loading system</span><span id="preCount">000</span></div>
+  <div class="preloader__bar"><i id="preBar"></i></div>
+</div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <a class="logo" href="#hero" aria-label="Devixa — home">devixa<i>.</i></a>
+  <nav class="nav">
+    <a href="#journey">Growth path</a>
+    <a href="#services">Services</a>
+    <a href="#work">Projects</a>
+    <a href="#estimate">Cost calculator</a>
+    <a href="#insights">Insights</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="header__right">
+    <div class="lang"><a href="../de/" hreflang="de" lang="de">DE</a><a class="is-on" aria-current="true" href="../en/" hreflang="en" lang="en">EN</a><a href="../" hreflang="bg" lang="bg">BG</a></div>
+    <a class="btn btn--sm" href="#contact" data-magnet><span>Start a project</span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav>
+    <a href="#journey"><small>01</small>Growth path</a>
+    <a href="#services"><small>02</small>Services</a>
+    <a href="#work"><small>03</small>Projects</a>
+    <a href="#estimate"><small>04</small>Cost calculator</a>
+    <a href="#insights"><small>05</small>Insights</a>
+    <a href="#contact"><small>06</small>Contact</a>
+  </nav>
+  <div class="menu__foot"><a href="mailto:office@devixa.de">office@devixa.de</a><div class="lang"><a href="../de/" hreflang="de" lang="de">DE</a><a class="is-on" aria-current="true" href="../en/" hreflang="en" lang="en">EN</a><a href="../" hreflang="bg" lang="bg">BG</a></div></div>
+</div>
+
+<aside class="index">
+  <a href="#journey" data-sec="journey"><b>01</b><span>Growth path</span></a>
+  <a href="#services" data-sec="services"><b>02</b><span>Services</span></a>
+  <a href="#work" data-sec="work"><b>03</b><span>Projects</span></a>
+  <a href="#estimate" data-sec="estimate"><b>04</b><span>Cost calculator</span></a>
+  <a href="#insights" data-sec="insights"><b>05</b><span>Insights</span></a>
+  <a href="#contact" data-sec="contact"><b>06</b><span>Contact</span></a>
+</aside>
+
+<main id="main">
+
+<section class="sec hero" id="hero" data-sec="hero">
+  <div class="sec-inner">
+    <div class="hero__meta mono">
+      <span>Digital engineering studio — Bulgaria (EU) / DE · BG · PL</span>
+      <span>N 42.6977° / E 23.3219°<br>Sofia · EU / GDPR</span>
+    </div>
+    <h1 class="hero__title" aria-label="We craft systems you can feel.">
+      <span class="ln"><span>We craft</span></span>
+      <span class="ln"><span>systems you</span></span>
+      <span class="ln ln--accent"><span>can feel.</span></span>
+    </h1>
+    <div class="hero__bottom">
+      <p class="hero__lead">Digital solutions for ambitious businesses: Websites, webshops, and business systems — built for your operations.</p>
+      <div class="hero__cta">
+        <a class="btn" href="#contact" data-magnet><span>Start a project</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="btn btn--ghost" href="#estimate" data-magnet><span>Calculate costs</span></a>
+      </div>
+    </div>
+    <dl class="hero__tags mono">
+      <div><dt>LOC</dt><dd>BG · EU</dd></div><div><dt>MKT</dt><dd>DE · BG · PL</dd></div><div><dt>LANG</dt><dd>EN / DE / BG</dd></div><div><dt>HOST</dt><dd>EU-ONLY</dd></div>
+    </dl>
+    <div class="hero__foot mono">
+      <a class="scrollcue" href="#journey"><i></i>Scroll to explore</a>
+      <span>Creative Solutions 88 EOOD · EU</span>
+    </div>
+  </div>
+</section>
+
+<section class="ticker" aria-label="Our commitments">
+  <div class="ticker__label mono"><b>00</b> Our commitments</div>
+  <div class="ticker__track" id="ticker"><div class="ticker__row"><span>Written fixed-price quote before project start</span><i>✦</i><span>Weekly updates with sandboxed preview environments</span><i>✦</i><span>Clients in Germany, Bulgaria, and Poland</span><i>✦</i><span>100% EU data sovereignty, GDPR compliance &amp; dedicated EU servers</span><i>✦</i><span>Long-term tech partnership &amp; same-day incident SLA</span><i>✦</i></div><div class="ticker__row" aria-hidden="true"><span>Written fixed-price quote before project start</span><i>✦</i><span>Weekly updates with sandboxed preview environments</span><i>✦</i><span>Clients in Germany, Bulgaria, and Poland</span><i>✦</i><span>100% EU data sovereignty, GDPR compliance &amp; dedicated EU servers</span><i>✦</i><span>Long-term tech partnership &amp; same-day incident SLA</span><i>✦</i></div></div>
+</section>
+
+<section class="sec journey" id="journey" data-sec="journey">
+  <div class="pin-wrap" id="journeyWrap">
+    <div class="pin-sticky">
+      <div class="sec-inner">
+        <header class="sec-head">
+          <p class="eyebrow mono"><b>01</b> Growth path</p>
+          <h2 class="h2">Five stages. One system that grows with you.</h2>
+          <p class="sec-lead">Start where you are. Every stage plugs into the next — no rebuilds, no dead ends.</p>
+        </header>
+        <div class="stages">
+          <ol class="stages__rail mono" id="stageRail">
+            <li><button type="button"><b>01</b>Company website</button></li>
+            <li><button type="button"><b>02</b>Webshop</button></li>
+            <li><button type="button"><b>03</b>Business systems</button></li>
+            <li><button type="button"><b>04</b>Integration &amp; automation</button></li>
+            <li><button type="button"><b>05</b>Your technology partner</button></li>
+          </ol>
+          <div class="stages__view">
+            <div class="stages__hud mono"><span>Stage <b id="stageNo">1</b>/5</span><span>SYS.CAPACITY <b id="stageCap">20</b>%</span></div>
+            <div class="stages__bar"><i id="stageBar"></i></div>
+            <div class="stages__cards" id="stageCards">
+              <article class="stage is-on"><span class="stage__no">01</span><p class="stage__kicker mono">Company website</p><h3>Get visible</h3><p>A fast, credible website that builds trust and generates enquiries — not a business card, but a sales channel.</p></article>
+              <article class="stage"><span class="stage__no">02</span><p class="stage__kicker mono">Webshop</p><h3>Sell</h3><p>An online shop with secure checkout, payment integration, and product management that grows with your range.</p></article>
+              <article class="stage"><span class="stage__no">03</span><p class="stage__kicker mono">Business systems</p><h3>Digitize operations</h3><p>When Excel and email are no longer enough: custom web systems for booking, order tracking, administration, and dashboards — built for your real processes.</p></article>
+              <article class="stage"><span class="stage__no">04</span><p class="stage__kicker mono">Integration &amp; automation</p><h3>Connect systems</h3><p>Your systems talk to each other: APIs, third-party integrations, automated reports, and AI-powered workflows such as transcription and intelligent search.</p></article>
+              <article class="stage"><span class="stage__no">05</span><p class="stage__kicker mono">Your technology partner</p><h3>Supported long-term</h3><p>After go-live, we keep going: maintenance, security, further development. Most of our clients have worked with us for years.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec services" id="services" data-sec="services">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>02</b> Services</p>
+      <h2 class="h2 rv">Built for your operations, not for a template.</h2>
+      <p class="sec-lead rv">Three service areas. Each project is engineered, documented and delivered with a fixed scope.</p>
+    </header>
+    <div class="svc-list">
+      <article class="svc rv" data-tilt>
+        <div class="svc__no mono">01 · Digitize processes</div>
+        <div class="svc__main"><h3>Custom Web Systems</h3><p>Standard software covers the standard. When your processes are different, we build the system that fits your operations.</p></div>
+        <ul class="svc__pains"><li>Excel and email processes</li><li>Broken data flow</li><li>Standard software does not fit</li></ul>
+        <div class="svc__foot"><ul class="chips mono"><li>React</li><li>Node.js</li><li>PHP</li><li>Laravel</li><li>MongoDB</li></ul><a class="more" href="https://devixa.de/en/services/web-systems">Learn more <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+      <article class="svc rv" data-tilt>
+        <div class="svc__no mono">02 · Digitize processes</div>
+        <div class="svc__main"><h3>AI Automation &amp; Integration</h3><p>Automation for us means: your systems exchange data themselves, reports generate themselves, routine disappears.</p></div>
+        <ul class="svc__pains"><li>Duplicate data entry</li><li>Systems do not talk to each other</li><li>Reports built by hand</li></ul>
+        <div class="svc__foot"><ul class="chips mono"><li>Node.js</li><li>PHP</li><li>REST APIs</li><li>Webhooks</li><li>OpenAI API</li></ul><a class="more" href="https://devixa.de/en/services/automation-integration">Learn more <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+      <article class="svc rv" data-tilt>
+        <div class="svc__no mono">03 · Supported long-term</div>
+        <div class="svc__main"><h3>Maintenance &amp; Long-Term Support</h3><p>A go-live is not a finish line. Websites and systems need updates, backups, and someone reachable when something breaks.</p></div>
+        <ul class="svc__pains"><li>Left alone after go-live</li><li>Security updates pile up</li><li>Small changes take weeks</li></ul>
+        <div class="svc__foot"><ul class="chips mono"><li>WordPress</li><li>Laravel</li><li>React</li><li>Node.js</li><li>PHP</li></ul><a class="more" href="https://devixa.de/en/services/maintenance-support">Learn more <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec work" id="work" data-sec="work">
+  <div class="pin-wrap" id="workWrap">
+    <div class="pin-sticky">
+      <div class="sec-inner">
+        <header class="sec-head sec-head--row">
+          <div><p class="eyebrow mono"><b>03</b> Selected projects</p><h2 class="h2">Live in production — today.</h2></div>
+          <p class="work__count mono"><b id="workNo">01</b> / 08</p>
+        </header>
+        <div class="work__track" id="workTrack">
+          <article class="proj">
+            <a class="proj__img" href="projects/snow-school.html" aria-label="Snow-School.bg — View project"><img src="../assets/img/project-snow-school.svg" alt="Snow-School.bg — Multi-tenant online booking platform." width="1200" height="800"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>01</span><span class="badge badge--live">Live</span><span>Tourism / Alpine booking</span></p>
+              <h3><a href="projects/snow-school.html">Snow-School.bg</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>Ski &amp; snowboard schools across Bulgarian ski resorts.</dd></div>
+                <div><dt>Task</dt><dd>Centralizing bookings for lessons &amp; gear across multiple resorts.</dd></div>
+                <div><dt>Solution</dt><dd>Multi-tenant online booking platform.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Web Application</li></ul><a class="more" href="projects/snow-school.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/modelo-mes.html" aria-label="Modelo MES — View project"><img src="../assets/img/project-modelo-mes.svg" alt="Modelo MES — Web-based MES system for recording and tracking factory production orders." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>02</span><span class="badge badge--live">Live</span><span>Industrial manufacturing</span></p>
+              <h3><a href="projects/modelo-mes.html">Modelo MES</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>Manufacturing &amp; industrial production facility.</dd></div>
+                <div><dt>Task</dt><dd>Order acceptance and production tracking with a continuous data flow and no media breaks.</dd></div>
+                <div><dt>Solution</dt><dd>Web-based MES system for recording and tracking factory production orders.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Node.js</li><li>React</li><li>MongoDB</li></ul><a class="more" href="projects/modelo-mes.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/manwalt.html" aria-label="ManWalt — View project"><img src="../assets/img/project-manwalt.svg" alt="ManWalt — Modern law firm web platform and intake engine." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>03</span><span class="badge badge--live">Live</span><span>Legal tech / Law firm presence</span></p>
+              <h3><a href="projects/manwalt.html">ManWalt</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>ManWalt Law Firm (Munich, Germany).</dd></div>
+                <div><dt>Task</dt><dd>Credible enterprise presence with streamlined client intake paths.</dd></div>
+                <div><dt>Solution</dt><dd>Modern law firm web platform and intake engine.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>PHP</li><li>JavaScript</li></ul><a class="more" href="projects/manwalt.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/vinaro.html" aria-label="Vinaro — View project"><img src="../assets/img/project-vinaro.svg" alt="Vinaro — Custom shop with secure payments, stock levels and automatic invoices." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>04</span><span class="badge">Concept</span><span>E-commerce / Wine &amp; delicatessen</span></p>
+              <h3><a href="projects/vinaro.html">Vinaro</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>Family winery selling online in Bulgaria and Germany.</dd></div>
+                <div><dt>Task</dt><dd>A webshop with subscription boxes and payments for two markets.</dd></div>
+                <div><dt>Solution</dt><dd>Custom shop with secure payments, stock levels and automatic invoices.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Laravel</li><li>React</li><li>Payments</li></ul><a class="more" href="projects/vinaro.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/klinikplan.html" aria-label="KlinikPlan — View project"><img src="../assets/img/project-klinikplan.svg" alt="KlinikPlan — System for doctors’ schedules, automatic reminders and a patient portal." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>05</span><span class="badge">Concept</span><span>Healthcare / Appointment booking</span></p>
+              <h3><a href="projects/klinikplan.html">KlinikPlan</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>Group of dental clinics with several practices.</dd></div>
+                <div><dt>Task</dt><dd>Online appointment booking and reminders without phone calls.</dd></div>
+                <div><dt>Solution</dt><dd>System for doctors’ schedules, automatic reminders and a patient portal.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Node.js</li><li>React</li><li>MongoDB</li></ul><a class="more" href="projects/klinikplan.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/frachtpilot.html" aria-label="FrachtPilot — View project"><img src="../assets/img/project-frachtpilot.svg" alt="FrachtPilot — Customer portal with tracking, documents and automatic notifications." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>06</span><span class="badge">Concept</span><span>Logistics / Customer portal</span></p>
+              <h3><a href="projects/frachtpilot.html">FrachtPilot</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>Freight forwarder with routes between Germany, Bulgaria and Poland.</dd></div>
+                <div><dt>Task</dt><dd>Real-time shipment tracking and fewer enquiries by email.</dd></div>
+                <div><dt>Solution</dt><dd>Customer portal with tracking, documents and automatic notifications.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Laravel</li><li>REST APIs</li><li>Webhooks</li></ul><a class="more" href="projects/frachtpilot.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/documind.html" aria-label="DocuMind — View project"><img src="../assets/img/project-documind.svg" alt="DocuMind — AI workflow: data extraction, human review and export to the accounting software." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>07</span><span class="badge">Concept</span><span>AI / Document processing</span></p>
+              <h3><a href="projects/documind.html">DocuMind</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>Accounting firm with a high volume of incoming invoices.</dd></div>
+                <div><dt>Task</dt><dd>An end to manual data entry from invoices and emails.</dd></div>
+                <div><dt>Solution</dt><dd>AI workflow: data extraction, human review and export to the accounting software.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Node.js</li><li>OpenAI API</li><li>Webhooks</li></ul><a class="more" href="projects/documind.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/baltica-stay.html" aria-label="Baltica Stay — View project"><img src="../assets/img/project-baltica-stay.svg" alt="Baltica Stay — Multilingual website with a booking module and online payment." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>08</span><span class="badge">Concept</span><span>Hospitality / Direct bookings</span></p>
+              <h3><a href="projects/baltica-stay.html">Baltica Stay</a></h3>
+              <dl>
+                <div><dt>Client</dt><dd>Boutique hotel on the Polish Baltic coast.</dd></div>
+                <div><dt>Task</dt><dd>More direct bookings and less commission paid to platforms.</dd></div>
+                <div><dt>Solution</dt><dd>Multilingual website with a booking module and online payment.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>PHP</li><li>JavaScript</li><li>Payments</li></ul><a class="more" href="projects/baltica-stay.html">View project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec process" id="process" data-sec="process">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>04</b> How we work</p>
+      <h2 class="h2 rv">Clear steps. No surprises.</h2>
+      <p class="sec-lead rv">Every project follows the same transparent process — from the first call to long-term support.</p>
+    </header>
+    <ol class="steps">
+      <li class="step rv"><span class="step__no">1</span><h3>Initial consultation</h3><p>We listen first: your processes, goals and constraints. You leave the call with a clear picture of what makes sense.</p></li>
+      <li class="step rv"><span class="step__no">2</span><h3>Written fixed-price quote</h3><p>Scope, timeline and price — in writing, before any work starts. No hourly surprises.</p></li>
+      <li class="step rv"><span class="step__no">3</span><h3>Build with weekly updates</h3><p>You see progress every week in your own preview environment and can give feedback at any time.</p></li>
+      <li class="step rv"><span class="step__no">4</span><h3>Go-live and support</h3><p>We launch together, train your team and stay on as your technology partner for maintenance and further development.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec estimate" id="estimate" data-sec="estimate">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>05</b> Cost calculator</p>
+      <h2 class="h2 rv">Configure your system.</h2>
+      <p class="sec-lead rv">Pick the components. Get an indicative range in seconds — and a written fixed-price quote after a short call.</p>
+    </header>
+    <form class="calc rv" id="calc" onsubmit="return false">
+      <div class="calc__opts">
+        <fieldset><legend class="mono"><b>A ·</b> System type</legend><div class="opts" role="radiogroup">
+          <label><input type="radio" name="type" value="site" checked><span>Company website</span></label><label><input type="radio" name="type" value="shop"><span>Webshop</span></label><label><input type="radio" name="type" value="system"><span>Business system</span></label><label><input type="radio" name="type" value="integration"><span>Integration &amp; automation</span></label>
+        </div></fieldset>
+        <fieldset><legend class="mono"><b>B ·</b> Components</legend><div class="opts">
+          <label><input type="checkbox" name="c" value="i18n"><span>Multi-language</span></label><label><input type="checkbox" name="c" value="cms"><span>Content management</span></label><label><input type="checkbox" name="c" value="booking"><span>Booking engine</span></label><label><input type="checkbox" name="c" value="pay"><span>Payments</span></label><label><input type="checkbox" name="c" value="portal"><span>Customer portal</span></label><label><input type="checkbox" name="c" value="dash"><span>Dashboards &amp; reporting</span></label><label><input type="checkbox" name="c" value="api"><span>Third-party APIs</span></label><label><input type="checkbox" name="c" value="ai"><span>AI workflows</span></label><label><input type="checkbox" name="c" value="migr"><span>Data migration</span></label>
+        </div></fieldset>
+        <fieldset><legend class="mono"><b>C ·</b> Timeline</legend><div class="opts" role="radiogroup">
+          <label><input type="radio" name="time" value="flex"><span>Flexible</span></label><label><input type="radio" name="time" value="std" checked><span>Standard</span></label><label><input type="radio" name="time" value="prio"><span>Priority</span></label>
+        </div></fieldset>
+      </div>
+      <aside class="calc__out" aria-live="polite">
+        <p class="mono calc__label">Indicative price range</p>
+        <p class="calc__price" id="calcPrice">—</p>
+        <p class="mono calc__vat">Net prices, excl. VAT</p>
+        <div class="calc__meter"><i id="calcMeter"></i></div>
+        <p class="calc__note">Around 30% below typical German agency rates. Non-binding estimate — your final price is fixed in a written quote before the project starts.</p>
+        <button class="btn btn--full" type="button" id="calcSend" data-magnet><span>Request fixed quote</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></button>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section class="sec insights" id="insights" data-sec="insights">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>06</b> Knowledge</p>
+      <h2 class="h2 rv">Insights</h2>
+    </header>
+    <div class="posts">
+      <a class="post rv" href="https://devixa.de/en/insights/ai-agent-automation">
+        <p class="mono post__top"><span>N° 01</span><span>5 min read</span></p>
+        <p class="post__cat mono">AI &amp; Process Automation</p>
+        <h3>What can an AI agent automate in a business?</h3>
+        <span class="more">Read article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="post rv" href="https://devixa.de/en/insights/ai-document-processing">
+        <p class="mono post__top"><span>N° 02</span><span>4 min read</span></p>
+        <p class="post__cat mono">AI &amp; Document Processing</p>
+        <h3>AI document processing workflows</h3>
+        <span class="more">Read article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="post rv" href="https://devixa.de/en/insights/ai-email-automation">
+        <p class="mono post__top"><span>N° 03</span><span>4 min read</span></p>
+        <p class="post__cat mono">Automation &amp; Integration</p>
+        <h3>AI email automation from inbox to workflow</h3>
+        <span class="more">Read article <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+    </div>
+    <div class="faq" id="faq">
+      <header class="faq__head">
+        <p class="eyebrow mono rv"><b>07</b> FAQ</p>
+        <h2 class="h2 h2--sm rv">Questions we are often asked.</h2>
+      </header>
+      <div class="faq__list">
+        <details class="rv" open><summary>How much does a website or business system cost at Devixa?</summary><p>Every project starts with a written fixed-price quote. Get a first estimate in our cost calculator — our prices are around 30% below typical German agency rates.</p></details>
+        <details class="rv"><summary>How long does a project take?</summary><p>A typical custom web system takes 2 to 4 months. During the build you get a weekly update and can follow progress in your own preview environment.</p></details>
+        <details class="rv"><summary>Where is my data hosted?</summary><p>Exclusively on servers inside the European Union. Data sovereignty and GDPR compliance are our standard, not an extra.</p></details>
+        <details class="rv"><summary>Do you work with clients in Germany?</summary><p>Yes. We work with clients in Germany, Bulgaria, Poland and internationally — in German, English and Bulgarian.</p></details>
+        <details class="rv"><summary>What happens after go-live?</summary><p>We stay on as your technology partner: maintenance, security updates and further development. We usually respond to incidents the same working day.</p></details>
+        <details class="rv"><summary>Do you take over existing websites and systems?</summary><p>Yes. After analysing the existing setup, we take over maintenance and further development for projects we did not build ourselves.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" data-sec="contact">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>08</b> Contact</p>
+      <h2 class="h2 h2--xl rv">Tell us what has to work.</h2>
+      <p class="sec-lead rv">Describe your process or project. We respond within one working day.</p>
+    </header>
+    <div class="contact__grid">
+      <ul class="contact__list rv">
+        <li><span class="mono">Office</span><a href="mailto:office@devixa.de">office@devixa.de</a></li>
+        <li><span class="mono">Support</span><a href="mailto:support@devixa.de">support@devixa.de</a></li>
+        <li><span class="mono">DE</span><a href="tel:+4915511419165">+49 155 11419165</a></li>
+        <li><span class="mono">BG</span><a href="tel:+359895780379">+359 895 780 379</a></li>
+      </ul>
+      <form class="form rv" id="contactForm" novalidate>
+        <label class="field"><span>Full name *</span><input name="name" type="text" autocomplete="name" required></label>
+        <label class="field"><span>Email *</span><input name="email" type="email" autocomplete="email" required></label>
+        <label class="field"><span>Company</span><input name="company" type="text" autocomplete="organization"></label>
+        <label class="field"><span>Project type *</span><select name="ptype" required><option value="" selected disabled>Please choose…</option><option>Company website</option><option>Webshop</option><option>Custom web system</option><option>AI automation &amp; integration</option><option>Maintenance &amp; support</option><option>Not sure yet</option></select></label>
+        <label class="field field--wide"><span>Estimated budget *</span><select name="budget" required><option value="" selected disabled>Please choose…</option><option>Under €1,000</option><option>€1,000 – €2,000</option><option>€2,000 – €3,000</option><option>Over €3,000</option><option>Not sure yet</option></select></label>
+        <label class="field field--wide"><span>Message *</span><textarea name="message" rows="5" required></textarea></label>
+        <label class="consent field--wide"><input type="checkbox" name="consent" required><span>I agree that my data is processed to answer my enquiry. <a href="https://devixa.de/en/privacy">Privacy policy</a></span></label>
+        <div class="form__foot field--wide">
+          <button class="btn" type="submit" data-magnet><span>Send enquiry</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="footer__big" aria-hidden="true">devixa<i>.</i></p>
+  <p class="footer__tag">Systems engineered in the EU. Supported for years.</p>
+  <div class="footer__cols">
+    <div><h4 class="mono">Contact</h4><a href="mailto:office@devixa.de">office@devixa.de</a><a href="mailto:support@devixa.de">support@devixa.de</a><a href="tel:+4915511419165">+49 155 11419165</a><a href="tel:+359895780379">+359 895 780 379</a></div>
+    <div><h4 class="mono">Markets</h4><span>Deutschland — DE</span><span>България — BG</span><span>Polska — PL</span><span>International</span></div>
+    <div><h4 class="mono">Legal</h4><a href="https://devixa.de/en/imprint">Imprint</a><a href="https://devixa.de/en/privacy">Privacy</a></div>
+    <div><h4 class="mono">Language</h4><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../en/" hreflang="en" lang="en">English</a><a href="../" hreflang="bg" lang="bg">Български</a></div>
+  </div>
+  <div class="footer__base mono"><span>© 2026 Creative Solutions 88 EOOD · Bulgaria (EU)</span><span>All rights reserved.</span><a href="#main">Back to top ↑</a></div>
+</footer>
+
+<script>window.I18N={"type":"System type","comps":"Components","time":"Timeline","range":"Indicative price range","vat":"excl. VAT","hello":"Hello,\nI would like a fixed-price quote for the following configuration:","required":"Please fill in the required fields.","sending":"Opening your email app with the enquiry ready to send. We respond within one working day.","subject":"Enquiry from","name":"Name","email":"Email","company":"Company","ptype":"Project type","budget":"Budget","about":"Enquiry about project"}</script>
+<script src="../assets/vendor/gsap.min.js"></script>
+<script src="../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../assets/vendor/lenis.min.js"></script>
+<script type="module" src="../js/main.js"></script>
+</body>
+</html>

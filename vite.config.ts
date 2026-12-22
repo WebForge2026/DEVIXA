@@ -1,8 +1,31 @@
+import { execFileSync } from 'node:child_process';
+import { readFileSync, existsSync } from 'node:fs';
+import { resolve, extname } from 'node:path';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), {
+    name: 'devixa-design-preview',
+    configureServer(server) {
+      execFileSync(process.execPath, ['scripts/design-build.mjs']);
+      const root = resolve('dist');
+      server.middlewares.use((req, res, next) => {
+        const path = new URL(req.url ?? '/', 'http://localhost').pathname;
+        let file: string | null = null;
+        const home = /^\/(bg|en|de)\/?$/.exec(path);
+        if (home) file = `${home[1]}.html`;
+        else if (/^\/(bg|en|de)\/projects\/[a-z0-9-]+\.html$/.test(path)) file = path.slice(1);
+        else if (/^\/design\/[a-zA-Z0-9_./-]+$/.test(path) && !path.includes('..')) file = path.slice(1);
+        if (!file) return next();
+        const absolute = resolve(root, file);
+        if (!absolute.startsWith(root + '/') || !existsSync(absolute)) return next();
+        const types: Record<string, string> = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml' };
+        res.setHeader('Content-Type', types[extname(absolute)] ?? 'application/octet-stream');
+        res.end(readFileSync(absolute));
+      });
+    },
+  }],
   resolve: {
     alias: { '@': new URL('.', import.meta.url).pathname },
   },

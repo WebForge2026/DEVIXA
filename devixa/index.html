@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devixa — уебсайтове, онлайн магазини и бизнес системи с фиксирана цена</title>
+<meta name="description" content="Дигитални решения за амбициозни бизнеси: уебсайтове, онлайн магазини и бизнес системи — изградени за вашите процеси. Писмена оферта с фиксирана цена.">
+<meta name="theme-color" content="#07080d">
+<link rel="alternate" hreflang="bg" href="./">
+<link rel="alternate" hreflang="en" href="en/">
+<link rel="alternate" hreflang="de" href="de/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Към съдържанието</a>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__mark">devixa<i>.</i></div>
+  <div class="preloader__row"><span>Зареждане на системата</span><span id="preCount">000</span></div>
+  <div class="preloader__bar"><i id="preBar"></i></div>
+</div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <a class="logo" href="#hero" aria-label="Devixa — начало">devixa<i>.</i></a>
+  <nav class="nav">
+    <a href="#journey">Път на растеж</a>
+    <a href="#services">Услуги</a>
+    <a href="#work">Проекти</a>
+    <a href="#estimate">Калкулатор</a>
+    <a href="#insights">Статии</a>
+    <a href="#contact">Контакт</a>
+  </nav>
+  <div class="header__right">
+    <div class="lang"><a href="de/" hreflang="de" lang="de">DE</a><a href="en/" hreflang="en" lang="en">EN</a><a class="is-on" aria-current="true" href="./" hreflang="bg" lang="bg">BG</a></div>
+    <a class="btn btn--sm" href="#contact" data-magnet><span>Стартирай проект</span></a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav>
+    <a href="#journey"><small>01</small>Път на растеж</a>
+    <a href="#services"><small>02</small>Услуги</a>
+    <a href="#work"><small>03</small>Проекти</a>
+    <a href="#estimate"><small>04</small>Калкулатор</a>
+    <a href="#insights"><small>05</small>Статии</a>
+    <a href="#contact"><small>06</small>Контакт</a>
+  </nav>
+  <div class="menu__foot"><a href="mailto:office@devixa.de">office@devixa.de</a><div class="lang"><a href="de/" hreflang="de" lang="de">DE</a><a href="en/" hreflang="en" lang="en">EN</a><a class="is-on" aria-current="true" href="./" hreflang="bg" lang="bg">BG</a></div></div>
+</div>
+
+<aside class="index">
+  <a href="#journey" data-sec="journey"><b>01</b><span>Път на растеж</span></a>
+  <a href="#services" data-sec="services"><b>02</b><span>Услуги</span></a>
+  <a href="#work" data-sec="work"><b>03</b><span>Проекти</span></a>
+  <a href="#estimate" data-sec="estimate"><b>04</b><span>Калкулатор</span></a>
+  <a href="#insights" data-sec="insights"><b>05</b><span>Статии</span></a>
+  <a href="#contact" data-sec="contact"><b>06</b><span>Контакт</span></a>
+</aside>
+
+<main id="main">
+
+<section class="sec hero" id="hero" data-sec="hero">
+  <div class="sec-inner">
+    <div class="hero__meta mono">
+      <span>Студио за дигитално инженерство — България (ЕС) / DE · BG · PL</span>
+      <span>N 42.6977° / E 23.3219°<br>Sofia · EU / GDPR</span>
+    </div>
+    <h1 class="hero__title" aria-label="Създаваме осезаеми системи.">
+      <span class="ln"><span>Създаваме</span></span>
+      <span class="ln ln--accent"><span>осезаеми</span></span>
+      <span class="ln"><span>системи.</span></span>
+    </h1>
+    <div class="hero__bottom">
+      <p class="hero__lead">Дигитални решения за амбициозни бизнеси: уебсайтове, онлайн магазини и бизнес системи — изградени за вашите процеси.</p>
+      <div class="hero__cta">
+        <a class="btn" href="#contact" data-magnet><span>Стартирай проект</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+        <a class="btn btn--ghost" href="#estimate" data-magnet><span>Изчисли цена</span></a>
+      </div>
+    </div>
+    <dl class="hero__tags mono">
+      <div><dt>LOC</dt><dd>BG · EU</dd></div><div><dt>MKT</dt><dd>DE · BG · PL</dd></div><div><dt>LANG</dt><dd>EN / DE / BG</dd></div><div><dt>HOST</dt><dd>EU-ONLY</dd></div>
+    </dl>
+    <div class="hero__foot mono">
+      <a class="scrollcue" href="#journey"><i></i>Разгледайте повече</a>
+      <span>Creative Solutions 88 EOOD · EU</span>
+    </div>
+  </div>
+</section>
+
+<section class="ticker" aria-label="Нашите гаранции">
+  <div class="ticker__label mono"><b>00</b> Нашите гаранции</div>
+  <div class="ticker__track" id="ticker"><div class="ticker__row"><span>Писмена оферта с фиксирана цена преди старта на проекта</span><i>✦</i><span>Седмични отчети и собствена среда за преглед</span><i>✦</i><span>Клиенти в Германия, България и Полша</span><i>✦</i><span>100% суверенитет на данните в ЕС, съответствие с GDPR и собствени сървъри в ЕС</span><i>✦</i><span>Дългосрочно технологично партньорство и реакция при инциденти в същия работен ден (SLA)</span><i>✦</i></div><div class="ticker__row" aria-hidden="true"><span>Писмена оферта с фиксирана цена преди старта на проекта</span><i>✦</i><span>Седмични отчети и собствена среда за преглед</span><i>✦</i><span>Клиенти в Германия, България и Полша</span><i>✦</i><span>100% суверенитет на данните в ЕС, съответствие с GDPR и собствени сървъри в ЕС</span><i>✦</i><span>Дългосрочно технологично партньорство и реакция при инциденти в същия работен ден (SLA)</span><i>✦</i></div></div>
+</section>
+
+<section class="sec journey" id="journey" data-sec="journey">
+  <div class="pin-wrap" id="journeyWrap">
+    <div class="pin-sticky">
+      <div class="sec-inner">
+        <header class="sec-head">
+          <p class="eyebrow mono"><b>01</b> Етапи на растеж</p>
+          <h2 class="h2">Пет етапа. Една система, която расте с вас.</h2>
+          <p class="sec-lead">Започнете оттам, където сте. Всеки етап се свързва със следващия — без преправяне, без задънени улици.</p>
+        </header>
+        <div class="stages">
+          <ol class="stages__rail mono" id="stageRail">
+            <li><button type="button"><b>01</b>Фирмен уебсайт</button></li>
+            <li><button type="button"><b>02</b>Онлайн магазин</button></li>
+            <li><button type="button"><b>03</b>Бизнес системи</button></li>
+            <li><button type="button"><b>04</b>Интеграция и автоматизация</button></li>
+            <li><button type="button"><b>05</b>Вашият технологичен партньор</button></li>
+          </ol>
+          <div class="stages__view">
+            <div class="stages__hud mono"><span>Stage <b id="stageNo">1</b>/5</span><span>SYS.CAPACITY <b id="stageCap">20</b>%</span></div>
+            <div class="stages__bar"><i id="stageBar"></i></div>
+            <div class="stages__cards" id="stageCards">
+              <article class="stage is-on"><span class="stage__no">01</span><p class="stage__kicker mono">Фирмен уебсайт</p><h3>Бъдете видими</h3><p>Бърз и надежден уебсайт, който изгражда доверие и генерира запитвания — не визитка, а канал за продажби.</p></article>
+              <article class="stage"><span class="stage__no">02</span><p class="stage__kicker mono">Онлайн магазин</p><h3>Продавайте</h3><p>Онлайн магазин със сигурно плащане, интеграция с платежни системи и управление на продукти, който расте с асортимента ви.</p></article>
+              <article class="stage"><span class="stage__no">03</span><p class="stage__kicker mono">Бизнес системи</p><h3>Дигитализирайте процесите</h3><p>Когато Excel и имейлът вече не стигат: индивидуални уеб системи за резервации, проследяване на поръчки, администрация и табла — изградени за реалните ви процеси.</p></article>
+              <article class="stage"><span class="stage__no">04</span><p class="stage__kicker mono">Интеграция и автоматизация</p><h3>Свържете системите</h3><p>Системите ви говорят помежду си: API, интеграции с трети страни, автоматични отчети и AI работни потоци като транскрипция и интелигентно търсене.</p></article>
+              <article class="stage"><span class="stage__no">05</span><p class="stage__kicker mono">Вашият технологичен партньор</p><h3>Дългосрочна подкрепа</h3><p>След пускането продължаваме: поддръжка, сигурност, развитие. Повечето ни клиенти работят с нас от години.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec services" id="services" data-sec="services">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>02</b> Услуги</p>
+      <h2 class="h2 rv">Изградено за вашите процеси, не по шаблон.</h2>
+      <p class="sec-lead rv">Три направления. Всеки проект е проектиран, документиран и предаден с фиксиран обхват.</p>
+    </header>
+    <div class="svc-list">
+      <article class="svc rv" data-tilt>
+        <div class="svc__no mono">01 · Дигитализиране на процеси</div>
+        <div class="svc__main"><h3>Индивидуални уеб системи</h3><p>Стандартният софтуер покрива стандарта. Когато процесите ви са различни, ние изграждаме системата, която пасва на дейността ви.</p></div>
+        <ul class="svc__pains"><li>Процеси в Excel и имейл</li><li>Прекъсвания на данните</li><li>Стандартният софтуер не пасва</li></ul>
+        <div class="svc__foot"><ul class="chips mono"><li>React</li><li>Node.js</li><li>PHP</li><li>Laravel</li><li>MongoDB</li></ul><a class="more" href="https://devixa.de/bg/services/web-systems">Научете повече <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+      <article class="svc rv" data-tilt>
+        <div class="svc__no mono">02 · Дигитализиране на процеси</div>
+        <div class="svc__main"><h3>AI автоматизация и интеграция</h3><p>Автоматизацията за нас означава: системите ви обменят данни сами, отчетите се генерират сами, рутината изчезва.</p></div>
+        <ul class="svc__pains"><li>Двойно въвеждане на данни</li><li>Системите не си говорят</li><li>Отчети на ръка</li></ul>
+        <div class="svc__foot"><ul class="chips mono"><li>Node.js</li><li>PHP</li><li>REST APIs</li><li>Webhooks</li><li>OpenAI API</li></ul><a class="more" href="https://devixa.de/bg/services/automation-integration">Научете повече <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+      <article class="svc rv" data-tilt>
+        <div class="svc__no mono">03 · Дългосрочна подкрепа</div>
+        <div class="svc__main"><h3>Поддръжка и дългосрочна подкрепа</h3><p>Пускането не е финалът. Уебсайтовете и системите се нуждаят от обновления, архиви и някой на разположение, когато нещо се счупи.</p></div>
+        <ul class="svc__pains"><li>Сами след пускането</li><li>Натрупани обновления за сигурност</li><li>Малки промени отнемат седмици</li></ul>
+        <div class="svc__foot"><ul class="chips mono"><li>WordPress</li><li>Laravel</li><li>React</li><li>Node.js</li><li>PHP</li></ul><a class="more" href="https://devixa.de/bg/services/maintenance-support">Научете повече <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec work" id="work" data-sec="work">
+  <div class="pin-wrap" id="workWrap">
+    <div class="pin-sticky">
+      <div class="sec-inner">
+        <header class="sec-head sec-head--row">
+          <div><p class="eyebrow mono"><b>03</b> Избрани проекти</p><h2 class="h2">В реална експлоатация — днес.</h2></div>
+          <p class="work__count mono"><b id="workNo">01</b> / 08</p>
+        </header>
+        <div class="work__track" id="workTrack">
+          <article class="proj">
+            <a class="proj__img" href="projects/snow-school.html" aria-label="Snow-School.bg — Виж проекта"><img src="assets/img/project-snow-school.svg" alt="Snow-School.bg — Платформа за онлайн резервации за множество училища." width="1200" height="800"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>01</span><span class="badge badge--live">Live</span><span>Туризъм / Планински резервации</span></p>
+              <h3><a href="projects/snow-school.html">Snow-School.bg</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Ски и сноуборд училища в българските ски курорти.</dd></div>
+                <div><dt>Задача</dt><dd>Централизиране на резервациите за уроци и екипировка в няколко курорта.</dd></div>
+                <div><dt>Решение</dt><dd>Платформа за онлайн резервации за множество училища.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Уеб приложение</li></ul><a class="more" href="projects/snow-school.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/modelo-mes.html" aria-label="Modelo MES — Виж проекта"><img src="assets/img/project-modelo-mes.svg" alt="Modelo MES — Уеб базирана MES система за регистриране и проследяване на производствени поръчки." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>02</span><span class="badge badge--live">Live</span><span>Индустриално производство</span></p>
+              <h3><a href="projects/modelo-mes.html">Modelo MES</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Производствено предприятие.</dd></div>
+                <div><dt>Задача</dt><dd>Приемане на поръчки и проследяване на производството с непрекъснат поток на данните.</dd></div>
+                <div><dt>Решение</dt><dd>Уеб базирана MES система за регистриране и проследяване на производствени поръчки.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Node.js</li><li>React</li><li>MongoDB</li></ul><a class="more" href="projects/modelo-mes.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/manwalt.html" aria-label="ManWalt — Виж проекта"><img src="assets/img/project-manwalt.svg" alt="ManWalt — Модерна уеб платформа за кантора с модул за прием на клиенти." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>03</span><span class="badge badge--live">Live</span><span>Legal Tech / Адвокатска кантора</span></p>
+              <h3><a href="projects/manwalt.html">ManWalt</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Адвокатска кантора ManWalt (Мюнхен, Германия).</dd></div>
+                <div><dt>Задача</dt><dd>Надеждно онлайн присъствие с лесен път за запитвания от клиенти.</dd></div>
+                <div><dt>Решение</dt><dd>Модерна уеб платформа за кантора с модул за прием на клиенти.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>PHP</li><li>JavaScript</li></ul><a class="more" href="projects/manwalt.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/vinaro.html" aria-label="Vinaro — Виж проекта"><img src="assets/img/project-vinaro.svg" alt="Vinaro — Магазин по поръчка със сигурни плащания, складови наличности и автоматични фактури." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>04</span><span class="badge">Концепт</span><span>E-commerce / Вино и деликатеси</span></p>
+              <h3><a href="projects/vinaro.html">Vinaro</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Семейна винарна с онлайн продажби в България и Германия.</dd></div>
+                <div><dt>Задача</dt><dd>Онлайн магазин с абонаментни кутии и плащания за два пазара.</dd></div>
+                <div><dt>Решение</dt><dd>Магазин по поръчка със сигурни плащания, складови наличности и автоматични фактури.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Laravel</li><li>React</li><li>Payments</li></ul><a class="more" href="projects/vinaro.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/klinikplan.html" aria-label="KlinikPlan — Виж проекта"><img src="assets/img/project-klinikplan.svg" alt="KlinikPlan — Система за графици на лекарите, автоматични напомняния и пациентски портал." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>05</span><span class="badge">Концепт</span><span>Здравеопазване / Записване на часове</span></p>
+              <h3><a href="projects/klinikplan.html">KlinikPlan</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Група дентални клиники с няколко кабинета.</dd></div>
+                <div><dt>Задача</dt><dd>Онлайн записване на часове и напомняния без телефонни обаждания.</dd></div>
+                <div><dt>Решение</dt><dd>Система за графици на лекарите, автоматични напомняния и пациентски портал.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Node.js</li><li>React</li><li>MongoDB</li></ul><a class="more" href="projects/klinikplan.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/frachtpilot.html" aria-label="FrachtPilot — Виж проекта"><img src="assets/img/project-frachtpilot.svg" alt="FrachtPilot — Клиентски портал с проследяване, документи и автоматични известия." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>06</span><span class="badge">Концепт</span><span>Логистика / Клиентски портал</span></p>
+              <h3><a href="projects/frachtpilot.html">FrachtPilot</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Спедиторска фирма с маршрути между Германия, България и Полша.</dd></div>
+                <div><dt>Задача</dt><dd>Проследяване на пратките в реално време и по-малко запитвания по имейл.</dd></div>
+                <div><dt>Решение</dt><dd>Клиентски портал с проследяване, документи и автоматични известия.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Laravel</li><li>REST APIs</li><li>Webhooks</li></ul><a class="more" href="projects/frachtpilot.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/documind.html" aria-label="DocuMind — Виж проекта"><img src="assets/img/project-documind.svg" alt="DocuMind — AI работен поток: извличане на данни, проверка от човек и експорт към счетоводния софтуер." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>07</span><span class="badge">Концепт</span><span>AI / Обработка на документи</span></p>
+              <h3><a href="projects/documind.html">DocuMind</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Счетоводна кантора с голям обем входящи фактури.</dd></div>
+                <div><dt>Задача</dt><dd>Край на ръчното въвеждане на данни от фактури и имейли.</dd></div>
+                <div><dt>Решение</dt><dd>AI работен поток: извличане на данни, проверка от човек и експорт към счетоводния софтуер.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>Node.js</li><li>OpenAI API</li><li>Webhooks</li></ul><a class="more" href="projects/documind.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+          <article class="proj">
+            <a class="proj__img" href="projects/baltica-stay.html" aria-label="Baltica Stay — Виж проекта"><img src="assets/img/project-baltica-stay.svg" alt="Baltica Stay — Многоезичен уебсайт с модул за резервации и онлайн плащане." width="1200" height="800" loading="lazy"></a>
+            <div class="proj__body">
+              <p class="proj__top mono"><span>08</span><span class="badge">Концепт</span><span>Хотелиерство / Директни резервации</span></p>
+              <h3><a href="projects/baltica-stay.html">Baltica Stay</a></h3>
+              <dl>
+                <div><dt>Клиент</dt><dd>Бутиков хотел на полското балтийско крайбрежие.</dd></div>
+                <div><dt>Задача</dt><dd>Повече директни резервации и по-малко комисиони към платформите.</dd></div>
+                <div><dt>Решение</dt><dd>Многоезичен уебсайт с модул за резервации и онлайн плащане.</dd></div>
+              </dl>
+              <div class="proj__foot"><ul class="chips mono"><li>PHP</li><li>JavaScript</li><li>Payments</li></ul><a class="more" href="projects/baltica-stay.html">Виж проекта <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec process" id="process" data-sec="process">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>04</b> Как работим</p>
+      <h2 class="h2 rv">Ясни стъпки. Без изненади.</h2>
+      <p class="sec-lead rv">Всеки проект следва един и същ прозрачен процес — от първия разговор до дългосрочната поддръжка.</p>
+    </header>
+    <ol class="steps">
+      <li class="step rv"><span class="step__no">1</span><h3>Първоначален разговор</h3><p>Първо слушаме: вашите процеси, цели и ограничения. След разговора знаете какво има смисъл.</p></li>
+      <li class="step rv"><span class="step__no">2</span><h3>Писмена оферта с фиксирана цена</h3><p>Обхват, срокове и цена — писмено, преди да започне работата. Без изненади при фактурирането.</p></li>
+      <li class="step rv"><span class="step__no">3</span><h3>Разработка със седмични отчети</h3><p>Всяка седмица виждате напредъка в собствена среда за преглед и можете да давате обратна връзка по всяко време.</p></li>
+      <li class="step rv"><span class="step__no">4</span><h3>Пускане и поддръжка</h3><p>Пускаме системата заедно, обучаваме екипа ви и оставаме ваш технологичен партньор за поддръжка и развитие.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec estimate" id="estimate" data-sec="estimate">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>05</b> Ценови калкулатор</p>
+      <h2 class="h2 rv">Конфигурирайте системата си.</h2>
+      <p class="sec-lead rv">Изберете компонентите. Получете ориентировъчен диапазон за секунди — и писмена оферта с фиксирана цена след кратък разговор.</p>
+    </header>
+    <form class="calc rv" id="calc" onsubmit="return false">
+      <div class="calc__opts">
+        <fieldset><legend class="mono"><b>A ·</b> Тип система</legend><div class="opts" role="radiogroup">
+          <label><input type="radio" name="type" value="site" checked><span>Фирмен уебсайт</span></label><label><input type="radio" name="type" value="shop"><span>Онлайн магазин</span></label><label><input type="radio" name="type" value="system"><span>Бизнес система</span></label><label><input type="radio" name="type" value="integration"><span>Интеграция и автоматизация</span></label>
+        </div></fieldset>
+        <fieldset><legend class="mono"><b>B ·</b> Компоненти</legend><div class="opts">
+          <label><input type="checkbox" name="c" value="i18n"><span>Многоезичност</span></label><label><input type="checkbox" name="c" value="cms"><span>Управление на съдържание</span></label><label><input type="checkbox" name="c" value="booking"><span>Резервации</span></label><label><input type="checkbox" name="c" value="pay"><span>Плащания</span></label><label><input type="checkbox" name="c" value="portal"><span>Клиентски портал</span></label><label><input type="checkbox" name="c" value="dash"><span>Табла и отчети</span></label><label><input type="checkbox" name="c" value="api"><span>API на трети страни</span></label><label><input type="checkbox" name="c" value="ai"><span>AI работни потоци</span></label><label><input type="checkbox" name="c" value="migr"><span>Миграция на данни</span></label>
+        </div></fieldset>
+        <fieldset><legend class="mono"><b>C ·</b> Срок</legend><div class="opts" role="radiogroup">
+          <label><input type="radio" name="time" value="flex"><span>Гъвкав</span></label><label><input type="radio" name="time" value="std" checked><span>Стандартен</span></label><label><input type="radio" name="time" value="prio"><span>Приоритетен</span></label>
+        </div></fieldset>
+      </div>
+      <aside class="calc__out" aria-live="polite">
+        <p class="mono calc__label">Ориентировъчен диапазон</p>
+        <p class="calc__price" id="calcPrice">—</p>
+        <p class="mono calc__vat">Цени без ДДС</p>
+        <div class="calc__meter"><i id="calcMeter"></i></div>
+        <p class="calc__note">Около 30% под типичните цени на германските агенции. Необвързваща оценка — крайната цена се фиксира в писмена оферта преди старта на проекта.</p>
+        <button class="btn btn--full" type="button" id="calcSend" data-magnet><span>Поискай фиксирана оферта</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></button>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<section class="sec insights" id="insights" data-sec="insights">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>06</b> Бележки от практиката</p>
+      <h2 class="h2 rv">Статии</h2>
+    </header>
+    <div class="posts">
+      <a class="post rv" href="https://devixa.de/bg/insights/ai-agent-automation">
+        <p class="mono post__top"><span>N° 01</span><span>5 мин. четене</span></p>
+        <p class="post__cat mono">AI и автоматизация на процеси</p>
+        <h3>Какво може да автоматизира AI агент в един бизнес?</h3>
+        <span class="more">Прочети статията <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="post rv" href="https://devixa.de/bg/insights/ai-document-processing">
+        <p class="mono post__top"><span>N° 02</span><span>4 мин. четене</span></p>
+        <p class="post__cat mono">AI и обработка на документи</p>
+        <h3>AI работни потоци за обработка на документи</h3>
+        <span class="more">Прочети статията <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="post rv" href="https://devixa.de/bg/insights/ai-email-automation">
+        <p class="mono post__top"><span>N° 03</span><span>4 мин. четене</span></p>
+        <p class="post__cat mono">Автоматизация и интеграция</p>
+        <h3>AI автоматизация на имейли — от пощата до работния поток</h3>
+        <span class="more">Прочети статията <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+    </div>
+    <div class="faq" id="faq">
+      <header class="faq__head">
+        <p class="eyebrow mono rv"><b>07</b> Въпроси</p>
+        <h2 class="h2 h2--sm rv">Въпроси, които често ни задават.</h2>
+      </header>
+      <div class="faq__list">
+        <details class="rv" open><summary>Колко струва уебсайт или бизнес система при Devixa?</summary><p>Преди всеки проект получавате писмена оферта с фиксирана цена. Ориентировъчна цена можете да изчислите в нашия калкулатор — цените ни са с около 30% по-ниски от типичните цени на германските агенции.</p></details>
+        <details class="rv"><summary>Колко време отнема един проект?</summary><p>Типичната индивидуална уеб система отнема от 2 до 4 месеца. По време на разработката получавате седмичен отчет и следите напредъка в собствена среда за преглед.</p></details>
+        <details class="rv"><summary>Къде се хостват данните ми?</summary><p>Само на сървъри в Европейския съюз. Суверенитетът на данните и съответствието с GDPR са наш стандарт, а не допълнителна услуга.</p></details>
+        <details class="rv"><summary>Работите ли с клиенти в Германия?</summary><p>Да. Работим с клиенти в Германия, България, Полша и по света — на немски, английски и български.</p></details>
+        <details class="rv"><summary>Какво следва след пускането?</summary><p>Оставаме ваш технологичен партньор: поддръжка, обновления за сигурност и развитие. Обикновено реагираме на инциденти в същия работен ден.</p></details>
+        <details class="rv"><summary>Поемате ли съществуващи уебсайтове и системи?</summary><p>Да. След анализ на съществуващата среда поемаме поддръжката и развитието и на проекти, които не сме изградили ние.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact" data-sec="contact">
+  <div class="sec-inner">
+    <header class="sec-head">
+      <p class="eyebrow mono rv"><b>08</b> Контакт</p>
+      <h2 class="h2 h2--xl rv">Кажете ни какво трябва да работи.</h2>
+      <p class="sec-lead rv">Опишете процеса или проекта си. Отговаряме в рамките на един работен ден.</p>
+    </header>
+    <div class="contact__grid">
+      <ul class="contact__list rv">
+        <li><span class="mono">Office</span><a href="mailto:office@devixa.de">office@devixa.de</a></li>
+        <li><span class="mono">Support</span><a href="mailto:support@devixa.de">support@devixa.de</a></li>
+        <li><span class="mono">DE</span><a href="tel:+4915511419165">+49 155 11419165</a></li>
+        <li><span class="mono">BG</span><a href="tel:+359895780379">+359 895 780 379</a></li>
+      </ul>
+      <form class="form rv" id="contactForm" novalidate>
+        <label class="field"><span>Име и фамилия *</span><input name="name" type="text" autocomplete="name" required></label>
+        <label class="field"><span>Имейл *</span><input name="email" type="email" autocomplete="email" required></label>
+        <label class="field"><span>Фирма</span><input name="company" type="text" autocomplete="organization"></label>
+        <label class="field"><span>Тип проект *</span><select name="ptype" required><option value="" selected disabled>Изберете…</option><option>Фирмен уебсайт</option><option>Онлайн магазин</option><option>Индивидуална уеб система</option><option>AI автоматизация и интеграция</option><option>Поддръжка и подкрепа</option><option>Все още не знам</option></select></label>
+        <label class="field field--wide"><span>Ориентировъчен бюджет *</span><select name="budget" required><option value="" selected disabled>Изберете…</option><option>Под 1 000 €</option><option>1 000 – 2 000 €</option><option>2 000 – 3 000 €</option><option>Над 3 000 €</option><option>Все още не знам</option></select></label>
+        <label class="field field--wide"><span>Съобщение *</span><textarea name="message" rows="5" required></textarea></label>
+        <label class="consent field--wide"><input type="checkbox" name="consent" required><span>Съгласен съм данните ми да бъдат обработени, за да получа отговор на запитването си. <a href="https://devixa.de/bg/privacy">Политика за поверителност</a></span></label>
+        <div class="form__foot field--wide">
+          <button class="btn" type="submit" data-magnet><span>Изпрати запитване</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></button>
+          <p class="form__status" id="formStatus" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="footer__big" aria-hidden="true">devixa<i>.</i></p>
+  <p class="footer__tag">Системи, разработени в ЕС. Поддържани с години.</p>
+  <div class="footer__cols">
+    <div><h4 class="mono">Контакт</h4><a href="mailto:office@devixa.de">office@devixa.de</a><a href="mailto:support@devixa.de">support@devixa.de</a><a href="tel:+4915511419165">+49 155 11419165</a><a href="tel:+359895780379">+359 895 780 379</a></div>
+    <div><h4 class="mono">Пазари</h4><span>Deutschland — DE</span><span>България — BG</span><span>Polska — PL</span><span>International</span></div>
+    <div><h4 class="mono">Правна информация</h4><a href="https://devixa.de/bg/imprint">Импресум</a><a href="https://devixa.de/bg/privacy">Поверителност</a></div>
+    <div><h4 class="mono">Език</h4><a href="de/" hreflang="de" lang="de">Deutsch</a><a href="en/" hreflang="en" lang="en">English</a><a href="./" hreflang="bg" lang="bg">Български</a></div>
+  </div>
+  <div class="footer__base mono"><span>© 2026 Creative Solutions 88 EOOD · Bulgaria (EU)</span><span>Всички права запазени.</span><a href="#main">Нагоре ↑</a></div>
+</footer>
+
+<script>window.I18N={"type":"Тип система","comps":"Компоненти","time":"Срок","range":"Ориентировъчен диапазон","vat":"без ДДС","hello":"Здравейте,\nбих искал(а) фиксирана оферта за следната конфигурация:","required":"Моля, попълнете задължителните полета.","sending":"Отваряме имейл клиента ви с готовото запитване. Отговаряме в рамките на един работен ден.","subject":"Запитване от","name":"Име","email":"Имейл","company":"Фирма","ptype":"Тип проект","budget":"Бюджет","about":"Запитване относно проект"}</script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

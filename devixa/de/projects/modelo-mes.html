@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo MES — Industrielle Fertigung | Devixa</title>
+<meta name="description" content="Ein webbasiertes Fertigungsleitsystem: von der Auftragsannahme bis zur Verfolgung in der Halle, ohne Bruch im Datenfluss.">
+<meta name="theme-color" content="#07080d">
+<link rel="alternate" hreflang="bg" href="../../projects/modelo-mes.html">
+<link rel="alternate" hreflang="en" href="../../en/projects/modelo-mes.html">
+<link rel="alternate" hreflang="de" href="../../de/projects/modelo-mes.html">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="is-project" data-accent="#ffb020" data-accent2="#ff6a3d">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__mark">devixa<i>.</i></div>
+  <div class="preloader__row"><span>System wird geladen</span><span id="preCount">000</span></div>
+  <div class="preloader__bar"><i id="preBar"></i></div>
+</div>
+
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<header class="header" id="header">
+  <a class="logo" href="../../de/" aria-label="Devixa — Startseite">devixa<i>.</i></a>
+  <nav class="nav">
+    <a href="../../de/#journey">Wachstumspfad</a>
+    <a href="../../de/#services">Leistungen</a>
+    <a href="../../de/#work">Projekte</a>
+    <a href="../../de/#estimate">Kostenrechner</a>
+    <a href="../../de/#insights">Insights</a>
+    <a href="../../de/#contact">Kontakt</a>
+  </nav>
+  <div class="header__right">
+    <div class="lang"><a class="is-on" aria-current="true" href="../../de/projects/modelo-mes.html" hreflang="de" lang="de">DE</a><a href="../../en/projects/modelo-mes.html" hreflang="en" lang="en">EN</a><a href="../../projects/modelo-mes.html" hreflang="bg" lang="bg">BG</a></div>
+    <a class="btn btn--sm" href="../../de/#contact" data-magnet><span>Projekt starten</span></a>
+    <button class="burger" id="burger" aria-label="Menü" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav>
+    <a href="../../de/#journey"><small>01</small>Wachstumspfad</a>
+    <a href="../../de/#services"><small>02</small>Leistungen</a>
+    <a href="../../de/#work"><small>03</small>Projekte</a>
+    <a href="../../de/#estimate"><small>04</small>Kostenrechner</a>
+    <a href="../../de/#insights"><small>05</small>Insights</a>
+    <a href="../../de/#contact"><small>06</small>Kontakt</a>
+  </nav>
+  <div class="menu__foot"><a href="mailto:office@devixa.de">office@devixa.de</a><div class="lang"><a class="is-on" aria-current="true" href="../../de/projects/modelo-mes.html" hreflang="de" lang="de">DE</a><a href="../../en/projects/modelo-mes.html" hreflang="en" lang="en">EN</a><a href="../../projects/modelo-mes.html" hreflang="bg" lang="bg">BG</a></div></div>
+</div>
+
+
+<main id="main">
+
+<section class="sec phero" id="hero" data-sec="hero">
+  <div class="sec-inner">
+    <a class="back mono" href="../../de/#work" data-in>← Alle Projekte</a>
+    <p class="proj__top mono" data-in><span>Projekt 02 / 08</span><span class="badge badge--live">Live</span><span>Industrielle Fertigung</span></p>
+    <h1 class="hero__title phero__title"><span class="ln"><span>Modelo MES</span></span></h1>
+    <p class="phero__lead" data-in>Ein webbasiertes Fertigungsleitsystem: von der Auftragsannahme bis zur Verfolgung in der Halle, ohne Bruch im Datenfluss.</p>
+    <dl class="phero__facts" data-in>
+      <div><dt class="mono">Branche</dt><dd>Industrielle Fertigung</dd></div>
+      <div><dt class="mono">Status</dt><dd>Im Produktivbetrieb.</dd></div>
+      <div><dt class="mono">Technik</dt><dd>Node.js · React · MongoDB</dd></div>
+      
+    </dl>
+    <figure class="phero__img" id="projFigure"><img src="../../assets/img/project-modelo-mes.svg" alt="Modelo MES — Webbasiertes MES zur Erfassung und Verfolgung von Fertigungsaufträgen." width="1200" height="800"></figure>
+  </div>
+</section>
+
+<section class="sec pbody" data-sec="insights">
+  <div class="sec-inner">
+    <div class="pcols">
+      <div class="pcol rv"><p class="eyebrow mono"><b>01</b> Kunde</p><p>Industrieller Fertigungsbetrieb.</p></div>
+      <div class="pcol rv"><p class="eyebrow mono"><b>02</b> Aufgabe</p><p>Auftragsannahme und Produktionsverfolgung mit durchgängigem Datenfluss — ohne Medienbrüche.</p></div>
+      <div class="pcol rv"><p class="eyebrow mono"><b>03</b> Lösung</p><p>Webbasiertes MES zur Erfassung und Verfolgung von Fertigungsaufträgen.</p></div>
+    </div>
+    <div class="pfeat">
+      <header><p class="eyebrow mono rv"><b>04</b> Was dazugehört</p></header>
+      <ol><li class="rv"><span class="mono">01</span><p>Erfassung von Fertigungsaufträgen</p></li><li class="rv"><span class="mono">02</span><p>Produktionsverfolgung je Auftrag</p></li><li class="rv"><span class="mono">03</span><p>Durchgängiger Datenfluss — keine manuelle Übertragung</p></li><li class="rv"><span class="mono">04</span><p>Zugriff im Browser, ohne Installation</p></li></ol>
+    </div>
+    <div class="ptech rv"><p class="eyebrow mono"><b>05</b> Technik</p><ul class="chips mono"><li>Node.js</li><li>React</li><li>MongoDB</li></ul></div>
+  </div>
+</section>
+
+<section class="sec pmore" data-sec="work">
+  <div class="sec-inner">
+    <header class="sec-head sec-head--row"><h2 class="h2 rv">Weitere Projekte</h2><a class="more rv" href="../../de/#work">Alle Projekte <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></header>
+    <div class="minis">
+      <a class="mini rv" href="manwalt.html">
+        <span class="mini__img"><img src="../../assets/img/project-manwalt.svg" alt="" width="1200" height="800" loading="lazy"></span>
+        <span class="proj__top mono"><span class="badge badge--live">Live</span><span>Legal Tech / Kanzleiauftritt</span></span>
+        <strong>ManWalt</strong>
+        <span class="more">Projekt ansehen <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="mini rv" href="vinaro.html">
+        <span class="mini__img"><img src="../../assets/img/project-vinaro.svg" alt="" width="1200" height="800" loading="lazy"></span>
+        <span class="proj__top mono"><span class="badge">Konzept</span><span>E-Commerce / Wein &amp; Feinkost</span></span>
+        <strong>Vinaro</strong>
+        <span class="more">Projekt ansehen <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+      <a class="mini rv" href="klinikplan.html">
+        <span class="mini__img"><img src="../../assets/img/project-klinikplan.svg" alt="" width="1200" height="800" loading="lazy"></span>
+        <span class="proj__top mono"><span class="badge">Konzept</span><span>Gesundheitswesen / Terminbuchung</span></span>
+        <strong>KlinikPlan</strong>
+        <span class="more">Projekt ansehen <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec pcta" data-sec="contact">
+  <div class="sec-inner">
+    <p class="eyebrow mono rv"><b>→</b> Kontakt</p>
+    <h2 class="h2 h2--xl rv">Sagen Sie uns, was funktionieren muss.</h2>
+    <p class="sec-lead rv">Beschreiben Sie Ihren Prozess oder Ihr Projekt. Wir antworten innerhalb eines Werktags.</p>
+    <div class="hero__cta rv">
+      <a class="btn" href="../../de/#contact" data-magnet><span>Projekt starten</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <a class="btn btn--ghost" href="../../de/#estimate" data-magnet><span>Kosten berechnen</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="footer__big" aria-hidden="true">devixa<i>.</i></p>
+  <p class="footer__tag">Systeme, entwickelt in der EU. Betreut über Jahre.</p>
+  <div class="footer__cols">
+    <div><h4 class="mono">Kontakt</h4><a href="mailto:office@devixa.de">office@devixa.de</a><a href="mailto:support@devixa.de">support@devixa.de</a><a href="tel:+4915511419165">+49 155 11419165</a><a href="tel:+359895780379">+359 895 780 379</a></div>
+    <div><h4 class="mono">Märkte</h4><span>Deutschland — DE</span><span>България — BG</span><span>Polska — PL</span><span>International</span></div>
+    <div><h4 class="mono">Rechtliches</h4><a href="https://devixa.de/de/imprint">Impressum</a><a href="https://devixa.de/de/privacy">Datenschutz</a></div>
+    <div><h4 class="mono">Sprache</h4><a href="../../de/projects/modelo-mes.html" hreflang="de" lang="de">Deutsch</a><a href="../../en/projects/modelo-mes.html" hreflang="en" lang="en">English</a><a href="../../projects/modelo-mes.html" hreflang="bg" lang="bg">Български</a></div>
+  </div>
+  <div class="footer__base mono"><span>© 2026 Creative Solutions 88 EOOD · Bulgaria (EU)</span><span>Alle Rechte vorbehalten.</span><a href="#main">Nach oben ↑</a></div>
+</footer>
+
+<script>window.I18N={"type":"Systemtyp","comps":"Komponenten","time":"Zeitrahmen","range":"Preisrahmen (Richtwert)","vat":"zzgl. MwSt.","hello":"Guten Tag,\nich hätte gern ein Festpreisangebot für folgende Konfiguration:","required":"Bitte füllen Sie die Pflichtfelder aus.","sending":"Ihr E-Mail-Programm öffnet sich mit der fertigen Anfrage. Wir antworten innerhalb eines Werktags.","subject":"Anfrage von","name":"Name","email":"E-Mail","company":"Unternehmen","ptype":"Projektart","budget":"Budget","about":"Anfrage zum Projekt"}</script>
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script type="module" src="../../js/main.js"></script>
+</body>
+</html>
