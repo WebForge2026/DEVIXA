@@ -47,7 +47,7 @@ for (const locale of locales) {
       url: SITE_URL,
       email: 'office@devixa.de',
       address: { '@type': 'PostalAddress', addressCountry: 'BG' },
-      areaServed: ['DE', 'BG', 'PL'],
+      areaServed: ['DE', 'BG'],
     },
   });
 

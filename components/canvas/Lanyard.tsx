@@ -79,7 +79,7 @@ const drawBadge = () => {
   ctx.fillStyle = 'rgba(226,228,233,0.55)';
   ctx.font = '400 22px ui-monospace, monospace';
   ctx.fillText('CREATIVE SOLUTIONS 88 EOOD', 40, 724);
-  ctx.fillText('ID 0088-EU · DE / BG / PL', 40, 758);
+  ctx.fillText('ID 0088-EU · DE / BG', 40, 758);
   // Barcode
   let x = 40;
   let seed = 7;

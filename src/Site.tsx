@@ -54,7 +54,7 @@ export const Site = ({ children }: { children: ReactNode }) => {
       url: site.url,
       email: site.contact.office,
       address: { '@type': 'PostalAddress', addressCountry: 'BG' },
-      areaServed: ['DE', 'BG', 'PL'],
+      areaServed: ['DE', 'BG'],
       contactPoint: [
         { '@type': 'ContactPoint', telephone: site.contact.phoneDE.display, contactType: 'sales', areaServed: 'DE', availableLanguage: ['en', 'de'] },
         { '@type': 'ContactPoint', telephone: site.contact.phoneBG.display, contactType: 'sales', areaServed: 'BG', availableLanguage: ['en', 'bg'] },

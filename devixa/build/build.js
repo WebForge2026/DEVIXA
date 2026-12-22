@@ -102,7 +102,7 @@ ${body({ base, home, url })}
   <p class="footer__tag">${t.footer.tag}</p>
   <div class="footer__cols">
     <div><h4 class="mono">${t.footer.contact}</h4><a href="mailto:office@devixa.de">office@devixa.de</a><a href="mailto:support@devixa.de">support@devixa.de</a><a href="tel:+4915511419165">+49 155 11419165</a><a href="tel:+359895780379">+359 895 780 379</a></div>
-    <div><h4 class="mono">${t.footer.markets}</h4><span>Deutschland — DE</span><span>България — BG</span><span>Polska — PL</span><span>International</span></div>
+    <div><h4 class="mono">${t.footer.markets}</h4><span>Deutschland — DE</span><span>България — BG</span><span>International</span></div>
     <div><h4 class="mono">${t.footer.legal}</h4><a href="https://devixa.de/${lang}/imprint">${t.footer.imprint}</a><a href="https://devixa.de/${lang}/privacy">${t.footer.privacy}</a></div>
     <div><h4 class="mono">${t.footer.language}</h4><a href="${url('de')}" hreflang="de" lang="de">Deutsch</a><a href="${url('en')}" hreflang="en" lang="en">English</a><a href="${url('bg')}" hreflang="bg" lang="bg">Български</a></div>
   </div>
@@ -142,7 +142,7 @@ function homeBody(t, lang) {
       </div>
     </div>
     <dl class="hero__tags mono">
-      <div><dt>LOC</dt><dd>BG · EU</dd></div><div><dt>MKT</dt><dd>DE · BG · PL</dd></div><div><dt>LANG</dt><dd>EN / DE / BG</dd></div><div><dt>HOST</dt><dd>EU-ONLY</dd></div>
+      <div><dt>LOC</dt><dd>BG · EU</dd></div><div><dt>MKT</dt><dd>DE · BG</dd></div><div><dt>LANG</dt><dd>EN / DE / BG</dd></div><div><dt>HOST</dt><dd>EU-ONLY</dd></div>
     </dl>
     <div class="hero__foot mono">
       <a class="scrollcue" href="#journey"><i></i>${t.hero.more}</a>

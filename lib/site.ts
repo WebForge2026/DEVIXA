@@ -5,7 +5,7 @@ export const site = {
   brand: 'Devixa',
   legalEntity: 'Creative Solutions 88 EOOD',
   location: 'Bulgaria (EU)',
-  markets: ['DE', 'BG', 'PL', 'INTL'] as const,
+  markets: ['DE', 'BG', 'INTL'] as const,
   /** Canonical origin for canonical URLs, hreflang, sitemap and Open Graph. */
   url: viteEnv.VITE_SITE_URL ?? 'https://devixa.de',
   contact: {

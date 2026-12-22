@@ -37,7 +37,6 @@ export const Footer = ({ locale, footer, nav, consentLabel }: { locale: Locale; 
             <ul className="mt-3 space-y-2 text-[#EEEEF2]/80">
               <li>Deutschland — DE</li>
               <li lang="bg">България — BG</li>
-              <li>Polska — PL</li>
               <li>International</li>
             </ul>
           </div>

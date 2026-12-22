@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: 'Devixa — Websites, Webshops & Business Systems at a Fixed Price',
     description:
-      'Websites, webshops and custom business systems at a fixed price: written quote, weekly updates, EU hosting (GDPR). Clients in Germany, Bulgaria and Poland.',
+      'Websites, webshops and custom business systems at a fixed price: written quote, weekly updates, EU hosting (GDPR). Clients in Germany and Bulgaria.',
     imprint: 'Legal notice of Creative Solutions 88 EOOD (Devixa): address, contact, company registration and VAT ID.',
     privacy: 'Devixa privacy policy: which data we process, why, for how long — and your rights under the GDPR.',
     notFound: 'Page not found',
@@ -19,7 +19,7 @@ export const en: Dictionary = {
     cta: 'Start a project',
   },
   hero: {
-    eyebrow: 'Digital engineering studio — Bulgaria (EU) / DE · BG · PL',
+    eyebrow: 'Digital engineering studio — Bulgaria (EU) / DE · BG',
     headline: ['We craft', 'systems you', 'can feel.'],
     sub: 'Digital solutions for ambitious businesses: Websites, webshops, and business systems — built for your operations.',
     ctaPrimary: 'Start a project',
@@ -32,7 +32,7 @@ export const en: Dictionary = {
     items: [
       'Written fixed-price quote before project start',
       'Weekly updates with sandboxed preview environments',
-      'Clients in Germany, Bulgaria, and Poland',
+      'Clients in Germany and Bulgaria',
       '100% EU data sovereignty, GDPR compliance & dedicated EU servers',
       'Long-term tech partnership & same-day incident SLA',
     ],
@@ -139,7 +139,7 @@ export const en: Dictionary = {
         ],
         caseStudy: {
           name: 'Vanetka',
-          body: 'Coupon management system with discount features for a client in Poland.',
+          body: 'Coupon management system with discount features for a client.',
         },
       },
       {
@@ -280,7 +280,7 @@ export const en: Dictionary = {
       { q: 'How much does a website or business system cost at Devixa?', a: 'Every project starts with a written fixed-price quote. Get a first estimate in our cost calculator — our prices are around 30% below typical German agency rates.' },
       { q: 'How long does a project take?', a: 'A typical custom web system takes 2 to 4 months. During the build you get a weekly update and can follow progress in your own preview environment.' },
       { q: 'Where is my data hosted?', a: 'Exclusively on servers inside the European Union. Data sovereignty and GDPR compliance are our standard, not an extra.' },
-      { q: 'Do you work with clients in Germany?', a: 'Yes. We work with clients in Germany, Bulgaria, Poland and internationally — in German, English and Bulgarian.' },
+      { q: 'Do you work with clients in Germany?', a: 'Yes. We work with clients in Germany, Bulgaria and internationally — in German, English and Bulgarian.' },
       { q: 'What happens after go-live?', a: 'We stay on as your technology partner: maintenance, security updates and further development. We usually respond to incidents the same working day.' },
       { q: 'Do you take over existing websites and systems?', a: 'Yes. After analysing the existing setup, we take over maintenance and further development for projects we did not build ourselves.' },
     ],

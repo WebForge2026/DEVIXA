@@ -9,7 +9,7 @@ import { MagneticButton } from '@/components/ui/MagneticButton';
 
 const SPECS = [
   ['LOC', 'BG · EU'],
-  ['MKT', 'DE · BG · PL'],
+  ['MKT', 'DE · BG'],
   ['LANG', 'EN / DE / BG'],
   ['HOST', 'EU-ONLY'],
 ] as const;

@@ -4,7 +4,7 @@ export const de: Dictionary = {
   meta: {
     title: 'Devixa — Websites, Webshops & Business-Systeme zum Festpreis',
     description:
-      'Websites, Webshops und Business-Systeme zum Festpreis: schriftliches Angebot, wöchentliche Updates, Hosting in der EU (DSGVO). Kunden in DE, BG und PL.',
+      'Websites, Webshops und Business-Systeme zum Festpreis: schriftliches Angebot, wöchentliche Updates, Hosting in der EU (DSGVO). Kunden in DE und BG.',
     imprint: 'Impressum der Creative Solutions 88 EOOD (Devixa): Anschrift, Kontakt, Registereintrag und Umsatzsteuer-ID.',
     privacy: 'Datenschutzerklärung von Devixa: welche Daten wir verarbeiten, wofür, wie lange — und welche Rechte Sie nach der DSGVO haben.',
     notFound: 'Seite nicht gefunden',
@@ -19,7 +19,7 @@ export const de: Dictionary = {
     cta: 'Projekt starten',
   },
   hero: {
-    eyebrow: 'Digital-Engineering-Studio — Bulgarien (EU) / DE · BG · PL',
+    eyebrow: 'Digital-Engineering-Studio — Bulgarien (EU) / DE · BG',
     headline: ['Wir bauen', 'Systeme, die', 'man spürt.'],
     sub: 'Digitale Lösungen für ambitionierte Unternehmen: Websites, Webshops und Business-Systeme — gebaut für Ihre Abläufe.',
     ctaPrimary: 'Projekt starten',
@@ -32,7 +32,7 @@ export const de: Dictionary = {
     items: [
       'Schriftliches Festpreisangebot vor Projektstart',
       'Wöchentliche Updates mit eigener Vorschau-Umgebung',
-      'Kunden in Deutschland, Bulgarien und Polen',
+      'Kunden in Deutschland und Bulgarien',
       '100 % EU-Datensouveränität, DSGVO-Konformität & dedizierte EU-Server',
       'Langfristige Technologiepartnerschaft & Reaktion auf Störungen am selben Werktag (SLA)',
     ],
@@ -139,7 +139,7 @@ export const de: Dictionary = {
         ],
         caseStudy: {
           name: 'Vanetka',
-          body: 'Gutscheinverwaltung mit Rabattfunktionen für einen Kunden in Polen.',
+          body: 'Gutscheinverwaltung mit Rabattfunktionen für einen Kunden.',
         },
       },
       {
@@ -280,7 +280,7 @@ export const de: Dictionary = {
       { q: 'Was kostet eine Website oder ein Business-System bei Devixa?', a: 'Vor jedem Projekt erhalten Sie ein schriftliches Festpreisangebot. Einen ersten Richtwert berechnen Sie in unserem Kostenrechner — unsere Preise liegen rund 30 % unter typischen Preisen deutscher Agenturen.' },
       { q: 'Wie lange dauert ein Projekt?', a: 'Ein typisches individuelles Websystem dauert 2 bis 4 Monate. Während der Umsetzung erhalten Sie jede Woche ein Update und sehen den Fortschritt in Ihrer eigenen Vorschau-Umgebung.' },
       { q: 'Wo werden meine Daten gehostet?', a: 'Ausschließlich auf Servern in der Europäischen Union. Datensouveränität und DSGVO-Konformität sind bei uns Standard, nicht Aufpreis.' },
-      { q: 'Arbeiten Sie mit Kunden in Deutschland?', a: 'Ja. Wir betreuen Kunden in Deutschland, Bulgarien, Polen und international — auf Deutsch, Englisch und Bulgarisch.' },
+      { q: 'Arbeiten Sie mit Kunden in Deutschland?', a: 'Ja. Wir betreuen Kunden in Deutschland, Bulgarien und international — auf Deutsch, Englisch und Bulgarisch.' },
       { q: 'Was passiert nach dem Go-live?', a: 'Wir bleiben Ihr Technologiepartner: Wartung, Sicherheitsupdates und Weiterentwicklung. Auf Störungen reagieren wir in der Regel am selben Werktag.' },
       { q: 'Übernehmen Sie auch bestehende Websites und Systeme?', a: 'Ja. Nach einer Analyse des bestehenden Setups übernehmen wir Wartung und Weiterentwicklung auch für Projekte, die wir nicht selbst gebaut haben.' },
     ],
