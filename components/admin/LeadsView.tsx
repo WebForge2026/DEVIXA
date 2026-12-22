@@ -125,9 +125,9 @@ const LeadDrawer = ({ lead, onClose, onChange }: { lead: Lead; onClose: () => vo
               <p className="mb-2 font-mono text-[10px] uppercase tracking-widest text-zinc-500">Calculator configuration</p>
               <div className="rounded-lg border border-zinc-800/80">
                 <div className="flex items-baseline justify-between border-b border-zinc-800/80 px-4 py-3">
-                  <span className="text-[12px] text-zinc-400">Quoted range</span>
+                  <span className="text-[12px] text-zinc-400">Indicative price</span>
                   <span className="text-xl font-semibold tabular-nums text-[#DC2626]">
-                    {fmtEur(lead.priceLow ?? devixa.low)} – {fmtEur(lead.priceHigh ?? devixa.high)}
+                    {lead.priceLow !== null && lead.priceHigh !== null ? (lead.priceLow === lead.priceHigh ? fmtEur(lead.priceLow) : `${fmtEur(lead.priceLow)} – ${fmtEur(lead.priceHigh)}`) : 'On request'}
                   </span>
                 </div>
                 <dl className="divide-y divide-zinc-800/80 text-[13px]">

@@ -15,6 +15,7 @@ import { StaticRouter } from 'react-router-dom/server';
 import { App } from '../src/App';
 import { getDictionary } from '../lib/i18n';
 import { getLegal } from '../lib/i18n/legal';
+import { terms } from '../lib/i18n/terms';
 import { getArticle } from '../lib/i18n/articles';
 import { getSiteDictionary } from '../lib/admin/content';
 import { locales } from '../lib/i18n/config';
@@ -75,6 +76,7 @@ for (const locale of locales) {
   }
   routes.push({ path: after('/imprint'), locale, title: getLegal(locale).imprint.title, description: base.meta.imprint });
   routes.push({ path: after('/privacy'), locale, title: getLegal(locale).privacy.title, description: base.meta.privacy });
+  routes.push({ path: after('/terms'), locale, title: terms[locale].title, description: terms[locale].sections[0]?.body[0] ?? terms[locale].title });
 }
 
 const template = readFileSync('dist/index.html', 'utf8');

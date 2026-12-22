@@ -104,3 +104,10 @@ create table if not exists admin_users (
 insert into admin_users (id, email, password_hash)
 select uuid(), 'admin@devixa.de', '$2y$10$2NrrGWJRGi0I5hqFccqtVOeavgBKS9zfsG0xWxgtUffD/fnbWSTz.'
 where not exists (select 1 from admin_users);
+-- Keep contact details together with the structured calculator request.
+alter table project_estimates
+  add column if not exists full_name varchar(120) null,
+  add column if not exists company varchar(160) null,
+  add column if not exists project_type varchar(80) null,
+  add column if not exists estimated_budget varchar(40) null,
+  add column if not exists message text null;

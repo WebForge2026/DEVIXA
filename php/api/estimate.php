@@ -23,7 +23,22 @@ $email = trim((string) ($_POST['contact_email'] ?? ''));
 $locale = $_POST['locale'] ?? null;
 $locale = is_string($locale) && in_array($locale, ['de', 'en', 'bg'], true) ? $locale : null;
 
+$contact = [];
+if (array_key_exists('full_name', $_POST)) {
+    foreach (['full_name', 'company', 'project_type', 'estimated_budget', 'message'] as $field) {
+        $contact[$field] = trim((string) ($_POST[$field] ?? ''));
+    }
+}
 $fieldErrors = [];
+if ($contact !== []) {
+    foreach (['full_name' => [2, 120], 'company' => [0, 160], 'project_type' => [1, 80], 'estimated_budget' => [1, 40], 'message' => [10, 5000]] as $field => [$min, $max]) {
+        $length = mb_strlen($contact[$field]);
+        if ($length < $min || $length > $max) $fieldErrors[$field] = ['invalid'];
+    }
+    if (($_POST['consent'] ?? null) !== 'on') $fieldErrors['consent'] = ['invalid'];
+    if ($contact['company'] === '') $contact['company'] = null;
+}
+
 if (!in_array($system, devixa_system_types(), true)) {
     $fieldErrors['system_type'] = ['invalid'];
 }
@@ -59,7 +74,8 @@ try {
         $email,
         $low,
         $high,
-        $locale
+        $locale,
+        $contact
     );
 } catch (Throwable $error) {
     error_log('[leads] save failed: ' . $error->getMessage());

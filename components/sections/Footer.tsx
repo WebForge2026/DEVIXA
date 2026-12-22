@@ -45,6 +45,7 @@ export const Footer = ({ locale, footer, nav, consentLabel }: { locale: Locale; 
             <ul className="mt-3 space-y-2 text-[#EEEEF2]/80">
               <li><Link className="hover:text-crimson" href={`/${locale}/imprint`}>{footer.imprint}</Link></li>
               <li><Link className="hover:text-crimson" href={`/${locale}/privacy`}>{footer.privacy}</Link></li>
+              <li><Link className="hover:text-crimson" href={`/${locale}/terms`}>{locale === 'bg' ? 'Условия за ползване' : locale === 'de' ? 'Nutzungsbedingungen' : 'Terms of use'}</Link></li>
               {consentLabel ? (
                 <li>
                   <ConsentSettingsLink label={consentLabel} className="uppercase tracking-[0.2em] hover:text-crimson" />

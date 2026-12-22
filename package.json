@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/prebuild.mjs && vite build && tsx scripts/prerender.ts && node scripts/design-build.mjs",
+    "build": "node scripts/prebuild.mjs && vite build && tsx scripts/prerender.ts && node scripts/design-build.mjs && tsx scripts/design-legal.ts && tsx scripts/design-content.ts",
     "preview": "vite preview",
     "lint": "tsc --noEmit && eslint .",
     "typecheck": "tsc --noEmit",
@@ -17,6 +17,7 @@
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.5",
     "@fontsource-variable/jetbrains-mono": "^5.2.5",
+    "@fontsource-variable/manrope": "^5.3.2",
     "@fontsource-variable/unbounded": "^5.2.5",
     "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.18.0",

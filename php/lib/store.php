@@ -68,7 +68,8 @@ function devixa_create_quote_lead(
     string $email,
     ?int $low,
     ?int $high,
-    ?string $locale
+    ?string $locale,
+    array $contact = []
 ): void {
     if ($low === null || $high === null) {
         $priceLabel = 'On request';
@@ -81,8 +82,8 @@ function devixa_create_quote_lead(
     devixa_pdo()->prepare(
         'insert into project_estimates
          (system_type, features, timeline, contact_email,
-          estimated_price, price_low, price_high, locale)
-         values (?,?,?,?,?,?,?,?)'
+          estimated_price, price_low, price_high, locale, full_name, company, project_type, estimated_budget, message)
+         values (?,?,?,?,?,?,?,?,?,?,?,?,?)'
     )->execute([
         $system,
         json_encode(array_values($features)),
@@ -91,7 +92,12 @@ function devixa_create_quote_lead(
         $priceLabel,
         $low,
         $high,
-        $locale
+        $locale,
+        $contact['full_name'] ?? null,
+        $contact['company'] ?? null,
+        $contact['project_type'] ?? null,
+        $contact['estimated_budget'] ?? null,
+        $contact['message'] ?? null
     ]);
 }
 

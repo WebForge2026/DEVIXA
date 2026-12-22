@@ -1,4 +1,5 @@
 import * as THREE from '../assets/vendor/three.module.min.js';
+import { calculatePrice } from './pricing.mjs';
 
 const { gsap, ScrollTrigger, Lenis } = window;
 const $ = (s, c = document) => c.querySelector(s);
@@ -300,28 +301,31 @@ if (matchMedia('(hover: hover) and (pointer: fine)').matches && !reduced) {
 /* ============================================================
    6. Price calculator (indicative ranges, € excl. VAT)
    ============================================================ */
-const PRICE = {
-  type: { site: [900, 1800], shop: [1900, 3600], system: [3500, 7500], integration: [1500, 4000] },
-  add: { i18n: [200, 450], cms: [250, 500], booking: [500, 1100], pay: [350, 800], portal: [700, 1500], dash: [600, 1300], api: [400, 1000], ai: [700, 1800], migr: [300, 900] },
-  time: { flex: .95, std: 1, prio: 1.2 },
-};
-const calc = $('#calc'), priceEl = $('#calcPrice'), meter = $('#calcMeter'), shown = { lo: 0, hi: 0 };
-const fmt = n => String(Math.round(n / 50) * 50).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const calc = $('#calc'), priceEl = $('#calcPrice'), meter = $('#calcMeter');
+let selectedQuote = null;
+const fmt = n => new Intl.NumberFormat(document.documentElement.lang).format(n);
+const onRequest = { bg: 'По запитване', en: 'On request', de: 'Auf Anfrage' }[document.documentElement.lang] || 'On request';
 function calcState() {
   const f = new FormData(calc), type = f.get('type'), comps = f.getAll('c'), time = f.get('time');
-  let [lo, hi] = PRICE.type[type]; comps.forEach(c => { lo += PRICE.add[c][0]; hi += PRICE.add[c][1]; });
+  const price = calculatePrice(type, comps, time);
   const label = n => $(`input[value="${n}"]`, calc).nextElementSibling.textContent;
-  return { lo: lo * PRICE.time[time], hi: hi * PRICE.time[time], text: `${L.type}: ${label(type)}\n${L.comps}: ${comps.map(label).join(', ') || '—'}\n${L.time}: ${label(time)}` };
+  return { price, text: `${L.type}: ${label(type)}\n${L.comps}: ${comps.map(label).join(', ') || '—'}\n${L.time}: ${label(time)}` };
 }
 function calcRender() {
-  const s = calcState(), draw = () => (priceEl.textContent = `${fmt(shown.lo)} – ${fmt(shown.hi)} €`);
-  meter.style.transform = `scaleX(${clamp(s.hi / 17000, .06, 1)})`;
-  if (reduced) { shown.lo = s.lo; shown.hi = s.hi; draw(); } else gsap.to(shown, { lo: s.lo, hi: s.hi, duration: .7, ease: 'power3.out', onUpdate: draw });
+  const s = calcState();
+  priceEl.textContent = s.price === null ? onRequest : `${fmt(s.price)} €`;
+  meter.style.transform = `scaleX(${s.price === null ? .06 : clamp(s.price / 4299, .06, 1)})`;
 }
 if (calc) { calc.addEventListener('change', calcRender); calcRender(); }
 calc && $('#calcSend').addEventListener('click', () => {
   const s = calcState(), form = $('#contactForm'), type = new FormData(calc).get('type');
-  form.elements.namedItem('message').value = `${L.hello}\n\n${s.text}\n${L.range}: ${fmt(s.lo)} – ${fmt(s.hi)} € ${L.vat}\n\n`;
+  const displayPrice = s.price === null ? onRequest : `${fmt(s.price)} € ${L.vat}`;
+  const config = new FormData(calc);
+  const systems = { site: 'website', shop: 'webshop', system: 'business-system', integration: 'integration' };
+  const features = { i18n: 'multilang', cms: 'cms', booking: 'booking', pay: 'payments', portal: 'portal', dash: 'dashboard', api: 'api', ai: 'ai', migr: 'migration' };
+  const times = { flex: 'flexible', std: 'standard', prio: 'priority' };
+  selectedQuote = { system: systems[type], features: config.getAll('c').map(id => features[id]), timeline: times[config.get('time')] };
+  form.elements.namedItem('message').value = `${L.hello}\n\n${s.text}\n${L.range}: ${displayPrice}\n\n`;
   form.elements.namedItem('ptype').selectedIndex = { site: 1, shop: 2, system: 3, integration: 4 }[type];
   scrollToEl($('#contact')); setTimeout(() => form.elements.namedItem('name').focus({ preventScroll: true }), 1500);
 });
@@ -346,15 +350,22 @@ if ($('#contactForm')) {
     const payload = new FormData();
     for (const [source, target] of [['name', 'full_name'], ['email', 'email'], ['company', 'company'], ['ptype', 'project_type'], ['budget', 'estimated_budget'], ['message', 'message'], ['consent', 'consent']]) payload.set(target, d.get(source) || '');
     payload.set('locale', locale);
+    if (selectedQuote) {
+      payload.set('contact_email', String(d.get('email') || ''));
+      payload.set('system_type', selectedQuote.system);
+      payload.set('timeline', selectedQuote.timeline);
+      selectedQuote.features.forEach(feature => payload.append('features[]', feature));
+    }
     const button = $('button[type="submit"]', form);
     button.disabled = true; status.classList.remove('is-bad'); status.textContent = msg[0];
     try {
-      const response = await fetch('/api/leads', { method: 'POST', body: payload, cache: 'no-store' });
+      const response = await fetch(selectedQuote ? '/api/estimate' : '/api/leads', { method: 'POST', body: payload, cache: 'no-store' });
       if (!response.ok) throw new Error('Submission failed');
-      form.reset(); status.textContent = window.devixaContactSuccess || msg[1];
+      form.reset(); selectedQuote = null; status.textContent = window.devixaContactSuccess || msg[1];
     } catch { status.classList.add('is-bad'); status.textContent = msg[2]; }
     finally { button.disabled = false; }
   });
+  form.elements.namedItem('ptype').addEventListener('change', () => { selectedQuote = null; });
   form.addEventListener('input', e => e.target.classList.remove('is-bad'));
 }
 

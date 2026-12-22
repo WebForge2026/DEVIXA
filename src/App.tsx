@@ -14,7 +14,7 @@ import { Site } from './Site';
 import { HomePage } from './pages/HomePage';
 import { ServicePage } from './pages/ServicePage';
 import { InsightPage } from './pages/InsightPage';
-import { ImprintPage, PrivacyPage } from './pages/LegalPages';
+import { ImprintPage, PrivacyPage, TermsPage } from './pages/LegalPages';
 import { NotFound } from './NotFound';
 
 /** Port of middleware.ts guard: / redirects to the preferred locale. */
@@ -77,6 +77,7 @@ export const App = () => (
     <Route path="/:locale/services/:slug" element={<LocaleRoute>{(l) => <ServicePage locale={l} />}</LocaleRoute>} />
     <Route path="/:locale/insights/:slug" element={<LocaleRoute>{(l) => <InsightPage locale={l} />}</LocaleRoute>} />
     <Route path="/:locale/imprint" element={<LocaleRoute>{(l) => <ImprintPage locale={l} />}</LocaleRoute>} />
+    <Route path="/:locale/terms" element={<LocaleRoute>{(l) => <TermsPage locale={l} />}</LocaleRoute>} />
     <Route path="/:locale/privacy" element={<LocaleRoute>{(l) => <PrivacyPage locale={l} />}</LocaleRoute>} />
 
     <Route path="/admin/login" element={<LoginGate />} />

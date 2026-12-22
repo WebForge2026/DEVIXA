@@ -14,9 +14,9 @@
   --line: color-mix(in srgb, var(--fg) 14%, transparent);
   --glass: color-mix(in srgb, var(--bg) 58%, transparent);
   --gut: clamp(20px, 5vw, 72px);
-  --display: "Unbounded", "Manrope", system-ui, sans-serif;
-  --body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --display: "Unbounded Variable", "Manrope Variable", system-ui, sans-serif;
+  --body: "Manrope Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono Variable", ui-monospace, Menlo, monospace;
   --ease: cubic-bezier(.2, .8, .2, 1);
 }
 @media (min-width: 1280px) { :root { --gut: 104px; } }

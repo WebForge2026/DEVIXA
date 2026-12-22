@@ -1,6 +1,13 @@
 /* Integrates the supplied design with the existing admin API. */
 (() => {
   const locale = document.documentElement.lang;
+  document.addEventListener('click', event => {
+    const link = event.target.closest('a[hreflang]');
+    const selected = link?.getAttribute('hreflang');
+    if (['bg', 'en', 'de'].includes(selected)) {
+      document.cookie = `NEXT_LOCALE=${selected}; Max-Age=31536000; Path=/; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
+    }
+  });
   const one = (selector, value) => {
     if (typeof value !== 'string' || !value.trim()) return;
     document.querySelectorAll(selector).forEach(el => { el.textContent = value; });
